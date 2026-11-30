@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ct-scan-alternative-body-shape-screening',
+    title: "A New 'CT Scan Alternative' Could Mean More CTs, Not Fewer",
+    excerpt: "A body-shape AI model unveiled at RSNA 2026 is being framed as a cheaper substitute for CT in population screening. The researchers' own goal statement says otherwise: it's built to find people who'd never get a CT — and send the flagged ones to one.",
+    date: 'November 30, 2026',
+    dateIso: '2026-11-30',
+    category: 'CT Utilization',
+    readingTime: 7,
+    keywords: ["ct scan alternative", "body shape AI screening", "CT utilization", "AI triage radiology", "CT reporting capacity"],
+  },
+  {
     slug: 'stat-ct-overuse-appropriate-use-criteria',
     title: "'Stat' CT Overuse: 1 in 4 Orders Lack a Clinical Reason",
     excerpt: "A 500,000-scan study found 24% of 'stat' CT orders lack a documented urgent reason, a gap in imaging appropriate use criteria that floods radiology queues.",

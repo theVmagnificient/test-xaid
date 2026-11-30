@@ -767,6 +767,13 @@
       "source": "",
       "date": "2026-11-27",
       "approved": "2026-11-27 founder-approved via telegram bot"
+    },
+    {
+      "slug": "ct-scan-alternative-body-shape-screening",
+      "topic": "A New 'CT Scan Alternative' Could Mean More CTs, Not Fewer",
+      "source": "",
+      "date": "2026-11-30",
+      "approved": "2026-11-30 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7317,6 +7324,101 @@
       "url": "evergreen-seo-pipeline:keyword-backlog",
       "date": "2026-11-27",
       "decision": "evergreen-seo-pipeline ran with backlogLow=true — no queued keyword available, 0 drafts produced. Backlog replenishment (DataForSEO keyword_suggestions) not performed by this autorun; out of scope for the autonomous drafting task."
+    },
+    {
+      "url": "evergreen-seo-pipeline:keyword-backlog",
+      "date": "2026-11-28",
+      "decision": "evergreen-seo-pipeline ran with backlogLow=true — no queued keyword available, 0 drafts produced. Backlog replenishment (DataForSEO keyword_suggestions) not performed by this autorun; out of scope for the autonomous drafting task."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-quality/study-finds-widespread-overuse-stat-ct-orders",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; exact duplicate of the Rad Partners stat-CT-overuse study already published as stat-ct-overuse-appropriate-use-criteria (2026-11-27). Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/worlds-largest-imaging-ai-trial-launches-13m-government-support",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28 under a slightly different URL (“imaging” vs “breast imaging”) for the same NHS EDITH trial already drafted 2026-11-27 as ai-breast-cancer-screening-second-read-trial (gate ready, factcheck fixed, not selected for publish). Not re-drafted to avoid cannibalizing the existing draft — resolve it (publish or kill) before revisiting this angle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/mergers-and-acquisitions/rad-partners-finalizes-acquisition-overseas-teleradiology-outfit",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; already scored 2026-11-27 (ranked below top-3 cutoff, low-volume keyword vol=10/KD=16). Existing teleradiology-vs-AI / PE-consolidation shelf covers this ground. Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/glp-1-weight-loss-linked-increased-breast-density",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; already drafted 2026-11-27 as breast-density-mammogram-glp-1-weight-loss (gate ready, factcheck pass) but not yet selected for publish. Not re-drafted — existing draft still pending a publish decision."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-radnet-ai-tool-predicting-five-year-breast-cancer-risk-routine-mammograms",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; disqualified under the HARD TOPIC RULE — single-vendor (RadNet/DeepHealth) FDA product-clearance announcement is competitor-adjacent airtime. Not drafted without explicit founder sign-off (same flag raised 2026-11-27)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/ct-imaging-links-air-pollution-faster-spinal-bone-loss",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; thematic overlap with published chest-ct-vertebral-bone-density-brain-aging article (opportunistic-incidental-CT-biomarker framing already spent); no measurable keyword demand. Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/midlife-metabolic-health-may-signal-future-risk-alzheimers-imaging-shows",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; already seen/scored 2026-11-27 as the weakest-fit survivor of this pool (preliminary RSNA abstract, MRI not CT, no keyword demand). Not drafted."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/who-oversees-digital-health-providers-face-a-regulatory-maze/875720/",
+      "date": "2026-11-28",
+      "decision": "re-ingested 2026-11-28; not imaging-specific at the source, redundant with existing FDA/vendor-governance article shelf (fda-ai-guidance-priorities-2027, coalition-for-health-ai-vendor-security-checklist, radiology-ai-vendor-evaluation-checklist). Lowest-fit item in the pool. Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-radnet-ai-tool-predicting-five-year-breast-cancer-risk-routine-mammograms",
+      "date": "2026-11-29",
+      "decision": "scored, not drafted — single-vendor RadNet/DeepHealth product clearance, disqualified under HARD TOPIC RULE (no-competitor-airtime); re-confirmed same disqualification as 2026-11-27/2026-11-25 passes."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/glp-1-weight-loss-linked-increased-breast-density",
+      "date": "2026-11-29",
+      "decision": "dedup — already drafted 2026-11-27 (breast-density-mammogram-glp-1-weight-loss, gate ready, factcheck pass) and still unintegrated; not re-drafted. No new angle needed."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/mergers-and-acquisitions/rad-partners-finalizes-acquisition-overseas-teleradiology-outfit",
+      "date": "2026-11-29",
+      "decision": "scored, not drafted — 6th+ entry in saturated teleradiology-PE-acquisition story cluster (none published; several disqualified for naming RP in-house AI tool); zero marginal value in another draft."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/new-pet-tracer-cocktail-could-help-find-root-cause-hospital-acquired-infections",
+      "date": "2026-11-29",
+      "decision": "dropped pre-score — preclinical PET/nuclear-medicine infection-imaging research, off-core modality, no CT-reporting-workflow or SEO angle for xAID."
+    },
+    {
+      "url": "evergreen-seo-pipeline:keyword-backlog",
+      "date": "2026-11-30",
+      "decision": "evergreen-seo-pipeline ran with backlogLow=true — no queued keyword available, 0 drafts produced. Backlog replenishment (DataForSEO keyword_suggestions) not performed by this autorun; out of scope for the autonomous drafting task."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-model-predicts-disease-risk-using-only-patients-body-shape",
+      "date": "2026-11-30",
+      "decision": "drafted (ct-scan-alternative-body-shape-screening, gate ready, factcheck fix-needed then fixed), highest fit/SEO/interest score of today's pool — selected and integrated for publish 2026-11-30."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/fda-clears-1st-siemens-healthineers-mri-system-designed-interventional-radiology",
+      "date": "2026-11-30",
+      "decision": "drafted (interventional-radiology-mri-reporting-bottleneck, gate ready, factcheck fix-needed then fixed) but not selected for publish — lower fit/SEO/interest score than the body-shape-AI draft, and the acquisition-vs-reporting angle is repetitive with prior ledger entries. Left unintegrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/rsna-names-sanjeev-bhalla-md-its-next-board-chair",
+      "date": "2026-11-30",
+      "decision": "dropped pre-score — board-chair personnel announcement, no CT-reporting-workflow or SEO angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/single-vaping-session-can-have-measurable-effect-vascular-function-mri-shows",
+      "date": "2026-11-30",
+      "decision": "dropped pre-score — MRI vascular-health study, off-core modality (not CT), no reporting-workflow or SEO angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms",
+      "date": "2026-11-30",
+      "decision": "dropped pre-score — new AI-vendor company launch (breast arterial calcification detection); disqualified under the HARD TOPIC RULE (no-competitor-airtime) regardless of fit, not drafted."
     }
   ]
 }
