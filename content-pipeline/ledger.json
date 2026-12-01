@@ -774,6 +774,13 @@
       "source": "",
       "date": "2026-11-30",
       "approved": "2026-11-30 founder-approved via telegram bot"
+    },
+    {
+      "slug": "acr-ai-accreditation-vendor-selection",
+      "topic": "ACR's New AI Accreditation Program: A New Line Item on the Vendor Checklist",
+      "source": "",
+      "date": "2026-12-01",
+      "approved": "2026-12-01 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7419,6 +7426,31 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms",
       "date": "2026-11-30",
       "decision": "dropped pre-score — new AI-vendor company launch (breast arterial calcification detection); disqualified under the HARD TOPIC RULE (no-competitor-airtime) regardless of fit, not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
+      "date": "2026-12-01",
+      "decision": "drafted twice: (1) acr-ai-accreditation-vendor-selection, gate ready, factcheck pass — highest fit/SEO/interest score and only factcheck-pass draft of today’s pool, selected and integrated for publish 2026-12-01; (2) radiology-ai-accreditation-framework, gate ready, factcheck fix-needed then fixed, softer explainer angle on the same news — not selected, left unintegrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/american-college-radiology-issues-substantive-lung-rads-update",
+      "date": "2026-12-01",
+      "decision": "drafted (lung-rads-update, gate ready, factcheck fix-needed then fixed — removed unsupported \"peer-reviewed\" qualifier on a publications stat) but not selected for publish — lower combined fit/SEO/interest score than the ACR accreditation draft and factcheck verdict was fix-needed rather than pass. Left unintegrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/image-guided-procedure-offers-promising-alternative-breast-cancer-surgery",
+      "date": "2026-12-01",
+      "decision": "dropped pre-score — interventional-radiology/breast-cancer-surgery-alternative story (cryoablation), no CT-reporting-workflow or AI angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-grants-breakthrough-device-status-harrisonai-foundation-model-drafting-radiology-reports",
+      "date": "2026-12-01",
+      "decision": "dropped pre-score — disqualified under the HARD TOPIC RULE (no-competitor-airtime): FDA Breakthrough Device news for Harrison.ai’s rival AI radiology-report-drafting foundation model is a competitor product/regulatory milestone announcement. Not drafted regardless of fit."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/manganese-based-mri-contrast-agent-shows-promise-phase-2-trial",
+      "date": "2026-12-01",
+      "decision": "dropped pre-score — MRI contrast-agent phase 2 trial, off-core modality (not CT) and no reporting-workflow or SEO angle for xAID."
     }
   ]
 }

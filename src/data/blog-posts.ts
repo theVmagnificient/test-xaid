@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'acr-ai-accreditation-vendor-selection',
+    title: "ACR's New AI Accreditation Program: A New Line Item on the Vendor Checklist",
+    excerpt: "ACR's new accreditation program evaluates how facilities select, deploy, and monitor AI — not whether an algorithm cleared the FDA. It accredits the practice, not the product; here's what that means for buyers comparing CT-reporting AI vendors.",
+    date: 'December 1, 2026',
+    dateIso: '2026-12-01',
+    category: 'Regulatory & Policy',
+    readingTime: 8,
+    keywords: ["ACR AI accreditation", "ACR AI Accreditation program", "radiology AI governance", "AI vendor evaluation imaging", "ACR SIIM practice parameter AI", "Assess-AI registry"],
+  },
+  {
     slug: 'ct-scan-alternative-body-shape-screening',
     title: "A New 'CT Scan Alternative' Could Mean More CTs, Not Fewer",
     excerpt: "A body-shape AI model unveiled at RSNA 2026 is being framed as a cheaper substitute for CT in population screening. The researchers' own goal statement says otherwise: it's built to find people who'd never get a CT — and send the flagged ones to one.",
