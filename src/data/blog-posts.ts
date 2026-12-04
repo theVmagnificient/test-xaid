@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'pixel-tracking-lawsuit-healthcare-websites',
+    title: "Your Imaging Center's Website Is a Bigger HIPAA Liability Than Your AI Vendor",
+    excerpt: 'A new class action accuses SimonMed Imaging of sending patient scheduling data to Meta, Google, and an ad-tech vendor via website trackers. Why outpatient imaging centers should audit their own marketing pixels before their AI vendor contracts.',
+    date: 'December 4, 2026',
+    dateIso: '2026-12-04',
+    category: 'Compliance',
+    readingTime: 7,
+    keywords: ["pixel tracking lawsuit healthcare", "website tracking HIPAA", "Meta Pixel healthcare lawsuit", "imaging center website compliance"],
+  },
+  {
     slug: 'acr-ai-accreditation-vendor-selection',
     title: "ACR's New AI Accreditation Program: A New Line Item on the Vendor Checklist",
     excerpt: "ACR's new accreditation program evaluates how facilities select, deploy, and monitor AI — not whether an algorithm cleared the FDA. It accredits the practice, not the product; here's what that means for buyers comparing CT-reporting AI vendors.",

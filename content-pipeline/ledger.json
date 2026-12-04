@@ -781,6 +781,13 @@
       "source": "",
       "date": "2026-12-01",
       "approved": "2026-12-01 founder-approved via telegram bot"
+    },
+    {
+      "slug": "pixel-tracking-lawsuit-healthcare-websites",
+      "topic": "Your Imaging Center's Website Is a Bigger HIPAA Liability Than Your AI Vendor",
+      "source": "",
+      "date": "2026-12-04",
+      "approved": "2026-12-04 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7451,6 +7458,96 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/manganese-based-mri-contrast-agent-shows-promise-phase-2-trial",
       "date": "2026-12-01",
       "decision": "dropped pre-score — MRI contrast-agent phase 2 trial, off-core modality (not CT) and no reporting-workflow or SEO angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/rsna-increases-federal-lobbying-efforts-amid-threats-specialty",
+      "date": "2026-12-02",
+      "decision": "drafted -> radiology-advocacy-policy-2027; REJECTED 2026-12-02 (autorun deep-verify HOLD/REJECT — draft kept in drafts/)"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
+      "date": "2026-12-02",
+      "decision": "drafted -> opportunistic-ct-screening-coronary-calcium (vendor-blind reframe around the regulatory category, no Qure.ai product/brand name per HARD TOPIC RULE); gate ready, factcheck fix-needed (claims-metadata PMID for the pulmonary-nodule stat is wrong -- 32585378 is an unrelated case report; correct citation is PMID 32658836 / DOI 10.1016/j.rmed.2020.106075 -- not exposed as a live link in the rendered article, so reader-facing content is clean). NOT selected for today's publish (radiology-advocacy-policy-2027 had a clean factcheck pass, preferred per selection rule). Draft kept un-integrated in drafts/ pending the metadata citation fix."
+    },
+    {
+      "url": "https://radiologybusiness.com/sponsored/58176/abbadox/rsna-2026-your-radiology-information-system-intelligent-automation-apparatus-if-not-it-should-be",
+      "date": "2026-12-02",
+      "decision": "drafted -> ris-automation-vs-ai-report-drafting (independent reframe on RIS-automation vs AI-report-drafting, not sourced from the Abbadox advertorial); gate REJECT, factcheck FAIL -- draft misattributes JACR longitudinal-study figures (25.8->19.3 sec, 54.6%->60.2% acceptance) to a different paper's DOI (10.1148/radiol.241646, which actually reports 34.2->19.8 sec and no acceptance metric) in body text, FAQ, FAQ JSON-LD, and the source line. Not selected. Draft kept un-integrated in drafts/ pending a human sourcing correction."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/imaging-reveals-differences-adolescent-athletes-brains-after-contact-sports",
+      "date": "2026-12-02",
+      "decision": "dropped pre-score -- off-core modality (MRI) and off-audience (pediatric/sports neuro-imaging), no CT-reporting-workflow or B2B-buyer angle for xAID."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-02",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/carolyn-meltzer-md-named-rsna-president",
+      "date": "2026-12-03",
+      "decision": "dropped pre-score -- leadership/personnel announcement (RSNA president), no CT-reporting-workflow or SEO angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/imaging-contrast/cost-operational-barriers-may-be-slowing-adoption-low-dose-mri-contrast-agents",
+      "date": "2026-12-03",
+      "decision": "drafted -> low-dose-mri-contrast-adoption-barriers; gate ready, factcheck fix-needed (self-contradiction on gadoquatrane availability date and stale 'ongoing trial' wording, both corrected during QA). NOT selected for today's publish (off-core modality -- MRI, not CT -- and lower fit/SEO score than cardiac-pet-imaging-protocol-update). Draft kept un-integrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/nuclear-medicine-experts-update-cardiac-pet-protocol-guidance-1st-time-decade",
+      "date": "2026-12-03",
+      "decision": "drafted -> cardiac-pet-imaging-protocol-update; REJECTED 2026-12-03 (autorun deep-verify HOLD/REJECT — draft kept in drafts/)"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/ct-derived-fat-quality-biomarkers-linked-cardiovascular-kidney-metabolic-syndrome",
+      "date": "2026-12-03",
+      "decision": "drafted -> ct-scan-for-visceral-fat-ckm-syndrome; gate needs-human, factcheck fix-needed (the automated adversarial verify step returned an empty placeholder/stub -- no live-web check actually ran against this draft's claims; the QA agent independently spot-verified the core statistics via web search and found them accurate, but flagged that a human should confirm why the formal fact-check step produced stub output). NOT selected for today's publish despite highest fit/SEO/interest scores (7/7/7) and on-core CT modality, because it lacks a completed live-web adversarial fact-check and gate is needs-human rather than ready. Draft kept un-integrated in drafts/ pending a human-confirmed fact-check re-run."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-03",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-04",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/patients-sue-simonmed-imaging-claiming-website-trackers-infringed-their-privacy",
+      "date": "2026-12-04",
+      "decision": "drafted -> pixel-tracking-lawsuit-healthcare-websites; gate ready, factcheck pass (8/8 claims verified). SELECTED for publish 2026-12-04 (integrated via 4-file contract) -- real SEO volume (\"pixel tracking lawsuit healthcare\" vol=30, kd=0) and equal fit/interest vs. the teleradiologist-tax draft, so chosen as the stronger SEO candidate."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/us-house-passes-radiologist-backed-bill-cut-red-tape-medicare-advantage",
+      "date": "2026-12-04",
+      "decision": "drafted -> medicare-advantage-prior-authorization-reform; gate REJECT, factcheck FAIL (ACR/RBMA \"67% understaffed... biggest threat for the third consecutive year\" stat contradicted by its own cited source; real figure is 69% in 2023, framing not present in source). Also high cannibalization risk vs. already-published radiology-prior-authorization-imaging-throughput (2026-07-03, same bill, same thesis/table device). NOT selected. Draft kept un-integrated in drafts/ pending a human-sourced stat fix and a cannibalization call."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/california-appeals-its-supreme-court-seeking-charge-income-taxes-out-state-teleradiologist",
+      "date": "2026-12-04",
+      "decision": "drafted -> teleradiologist-multi-state-income-tax; gate ready, factcheck pass (11/11 claims verified, incl. direct PDF verification of CA Court of Appeal opinion A172054). NOT selected for today's publish (lower SEO score -- no DataForSEO volume data, treated as thought-leadership not SEO play -- vs. pixel-tracking-lawsuit-healthcare-websites which had equal fit/interest but real search volume). Draft kept un-integrated in drafts/, publish-ready for a future day."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/acr-urges-medicare-change-coverage-rules-peripheral-nerve-procedures",
+      "date": "2026-12-04",
+      "decision": "dropped pre-draft -- off-core interventional-radiology Medicare-coverage-rule advocacy, no CT-reporting/AI/workflow angle for xAID."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-assisted-drafting-boosts-radiologists-thyroid-report-completeness-50-radnet-claims",
+      "date": "2026-12-04",
+      "decision": "disqualified pre-draft -- competitor-airtime rule (self-reported RadNet/DeepHealth product-capability claim at RSNA); on-thesis otherwise but not eligible per HARD TOPIC RULE."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+      "date": "2026-12-04",
+      "decision": "disqualified pre-draft -- competitor-airtime rule (named competitor product announcements: Aidoc, Radiology Partners, Harrison.ai FDA breakthrough status); no viable vendor-blind reframe."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/80-patients-respond-well-image-guided-pain-procedure-after-knee-replacement-study-finds",
+      "date": "2026-12-04",
+      "decision": "dropped pre-draft -- orthopedic/IR pain-management clinical study, no CT-reporting/AI/workflow tie-in for xAID's B2B audience."
     }
   ]
 }
