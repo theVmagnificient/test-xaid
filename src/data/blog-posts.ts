@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ct-scan-for-visceral-fat-ckm-syndrome',
+    title: 'CT Fat Quality: A New Opportunistic CKM Biomarker',
+    excerpt: "A 23,020-patient RSNA 2026 study shows CT fat density, not volume, tracks CKM syndrome stage — a biomarker every routine abdominal CT already contains.",
+    date: 'December 5, 2026',
+    dateIso: '2026-12-05',
+    category: 'Clinical Evidence',
+    readingTime: 7,
+    keywords: ["CT scan for visceral fat", "CKM syndrome", "cardiovascular-kidney-metabolic syndrome", "fat quality CT", "opportunistic CT screening", "visceral fat density"],
+  },
+  {
     slug: 'pixel-tracking-lawsuit-healthcare-websites',
     title: "Your Imaging Center's Website Is a Bigger HIPAA Liability Than Your AI Vendor",
     excerpt: 'A new class action accuses SimonMed Imaging of sending patient scheduling data to Meta, Google, and an ad-tech vendor via website trackers. Why outpatient imaging centers should audit their own marketing pixels before their AI vendor contracts.',

@@ -6,8 +6,8 @@ import KeyStats from '@/components/KeyStats';
 const CtScanForVisceralFatCkmSyndrome = () => {
   const post = {
     title: 'CT Fat Quality: A New Opportunistic CKM Biomarker',
-    dateIso: '2026-12-03',
-    date: 'December 3, 2026',
+    dateIso: '2026-12-05',
+    date: 'December 5, 2026',
     category: 'Clinical Evidence',
     readingTime: 7,
     description: "A 23,020-patient RSNA 2026 study shows CT fat density, not volume, tracks CKM syndrome stage — a biomarker every routine abdominal CT already contains.",
@@ -22,7 +22,7 @@ const CtScanForVisceralFatCkmSyndrome = () => {
         <meta property="og:type" content="article" />
         <meta property="og:title" content="CT Fat Quality: A New Opportunistic CKM Biomarker | xAID" />
         <meta property="og:description" content="A 23,020-patient RSNA 2026 study shows CT fat density, not volume, tracks CKM syndrome stage — a biomarker every routine abdominal CT already contains." />
-        <meta property="og:url" content="https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome" />
+        <meta property="og:url" content="https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome/" />
         <meta property="og:image" content="https://xaid.ai/og-image.png" />
         <meta property="og:site_name" content="xAID" />
         <meta property="article:published_time" content={post.dateIso} />
@@ -36,7 +36,7 @@ const CtScanForVisceralFatCkmSyndrome = () => {
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xaid.ai/" },
             { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://xaid.ai/blog" },
-            { "@type": "ListItem", "position": 3, "name": post.title, "item": "https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome" }
+            { "@type": "ListItem", "position": 3, "name": post.title, "item": "https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome/" }
           ]
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
@@ -46,7 +46,7 @@ const CtScanForVisceralFatCkmSyndrome = () => {
           "description": post.description,
           "datePublished": post.dateIso,
           "dateModified": post.dateIso,
-          "url": "https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome",
+          "url": "https://xaid.ai/blog/ct-scan-for-visceral-fat-ckm-syndrome/",
           "image": "https://xaid.ai/og-image.png",
           "author": { "@type": "Organization", "name": "xAID", "url": "https://xaid.ai" },
           "publisher": { "@type": "Organization", "name": "xAID", "url": "https://xaid.ai" },
@@ -120,8 +120,8 @@ const CtScanForVisceralFatCkmSyndrome = () => {
           items={[
             { stat: '23,020', label: 'Adults analyzed on CT', sub: 'Stanford, RSNA 2026' },
             { stat: '~90%', label: 'US adults meet CKM stage 1+', sub: 'JAMA, 2024 NHANES analysis' },
-            { stat: '~2x', label: 'Higher odds of kidney failure', sub: 'with denser fat at stage 4' },
-            { stat: 'Seconds', label: 'To extract fat quality from a CT', sub: 'no extra scan or radiation' },
+            { stat: '~2x', label: 'Higher kidney failure odds', sub: 'with denser fat at stage 4' },
+            { stat: 'Seconds', label: 'To extract fat quality', sub: 'no extra scan or radiation' },
           ]}
         />
 

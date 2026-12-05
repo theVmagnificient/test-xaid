@@ -223,6 +223,10 @@ const LungRadsUpdate = () => {
                     desc: "Dictation macros, PACS/RIS structured templates, and any AI report-drafting tool each need a separate confirmation that they reflect v2026 — a radiologist who knows the new rules can still be handed a template built on the old ones.",
                   },
                   {
+                    title: 'Add a version check to AI vendor evaluation',
+                    desc: 'For any site evaluating or already running an AI reporting tool for lung screening, "does the template already match the current Lung-RADS version" is now a concrete due-diligence question — not a general reassurance about "staying current." Ask how the vendor updates classification logic when ACR revises the standard, and how long that took for past versions.',
+                  },
+                  {
                     title: 'The cutover has to happen before the next read, not after',
                     desc: 'Lung-RADS versioning isn\'t something to patch retroactively. A report generated on v2022 logic the week v2026 takes effect is already noncompliant with current guidance — the fix has to land before the next screening CT, not after an audit or registry submission flags it.',
                   },
@@ -310,9 +314,9 @@ const LungRadsUpdate = () => {
                 <div className="text-xaid-blue text-xs font-medium mb-2">Clinical Evidence</div>
                 <div className="text-white text-sm font-medium group-hover:text-xaid-blue transition-colors leading-snug">AI Malignancy Risk Models for Incidental Lung Nodules</div>
               </Link>
-              <Link to="/blog/bi-rads-pediatric-structured-reporting/" className="bg-white/5 border border-white/10 rounded-xl p-5 hover:bg-white/10 transition-colors group">
-                <div className="text-xaid-blue text-xs font-medium mb-2">AI Technology</div>
-                <div className="text-white text-sm font-medium group-hover:text-xaid-blue transition-colors leading-snug">ACR: BI-RADS Wasn't Built for Kids</div>
+              <Link to="/blog/acr-ai-accreditation-vendor-selection/" className="bg-white/5 border border-white/10 rounded-xl p-5 hover:bg-white/10 transition-colors group">
+                <div className="text-xaid-blue text-xs font-medium mb-2">Regulatory &amp; Policy</div>
+                <div className="text-white text-sm font-medium group-hover:text-xaid-blue transition-colors leading-snug">ACR's New AI Accreditation Program: A New Line Item on the Vendor Checklist</div>
               </Link>
             </div>
           </div>

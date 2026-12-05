@@ -788,6 +788,13 @@
       "source": "",
       "date": "2026-12-04",
       "approved": "2026-12-04 founder-approved via telegram bot"
+    },
+    {
+      "slug": "ct-scan-for-visceral-fat-ckm-syndrome",
+      "topic": "CT Fat Quality: A New Opportunistic CKM Biomarker",
+      "source": "",
+      "date": "2026-12-05",
+      "approved": "2026-12-05 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7548,6 +7555,36 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/80-patients-respond-well-image-guided-pain-procedure-after-knee-replacement-study-finds",
       "date": "2026-12-04",
       "decision": "dropped pre-draft -- orthopedic/IR pain-management clinical study, no CT-reporting/AI/workflow tie-in for xAID's B2B audience."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/ct-derived-fat-quality-biomarkers-linked-cardiovascular-kidney-metabolic-syndrome",
+      "date": "2026-12-05",
+      "decision": "re-drafted -> ct-scan-for-visceral-fat-ckm-syndrome; gate ready, factcheck pass (prior 2026-12-03 run's fact-check stub bug resolved -- 10/10 claims independently verified via live web access). SELECTED for today's publish: highest combined fit/SEO/interest scores (8/7/7), real DataForSEO search volume (590/mo, KD 0) vs the other ready+pass candidate (lung-rads-update, vol 10), on-core CT modality, no competitor-airtime conflict."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/california-appeals-its-supreme-court-seeking-charge-income-taxes-out-state-teleradiologist",
+      "date": "2026-12-05",
+      "decision": "re-drafted -> teleradiologist-tax-ic-staffing-risk (narrower 1099-vs-W2 staffing-model angle); gate needs-human, factcheck fix-needed (one 'narrowed Bindley' precision overstatement, corrected during QA). NOT selected -- high cannibalization risk against the un-integrated same-topic sibling draft teleradiologist-multi-state-income-tax.tsx (2026-12-04, also gate ready/factcheck pass, same case). Both drafts kept un-integrated in drafts/ pending a founder pick between the two framings."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/american-college-radiology-issues-substantive-lung-rads-update",
+      "date": "2026-12-05",
+      "decision": "re-drafted -> lung-rads-update (reporting-schema/template-compliance angle, distinct from already-published screening-eligibility pieces); gate ready, factcheck pass (12/13 claims verified live, 1 source Cloudflare-blocked but corroborated by 3 others). NOT selected for today's publish -- lower SEO value (targetKeyword 'Lung-RADS update', vol 10) than the CKM/fat-quality piece (vol 590). Draft kept un-integrated in drafts/, publish-ready for a future day."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
+      "date": "2026-12-05",
+      "decision": "scored but not re-drafted (dedupOk=false) -- thesis overlaps both the published fda-ai-medical-imaging-clearance-pace and the un-integrated backlog draft opportunistic-ct-screening-coronary-calcium (built from this same article, known wrong-PMID issue still unresolved); only worth a fresh commission if narrowed specifically to the FDA-clearance+Medicare-payment-pathway angle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/us-house-passes-radiologist-backed-bill-cut-red-tape-medicare-advantage",
+      "date": "2026-12-05",
+      "decision": "scored but not re-drafted (dedupOk=false) -- ledger shows this was already drafted and gate-REJECTED/factcheck-FAILED previously (misstated ACR/RBMA understaffing stat) with high cannibalization vs the published radiology-prior-authorization-imaging-throughput (same bill, same table device). Only viable, if at all, as a short legislative-status update appended to that existing post, not a standalone article."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/imaging-contrast/cost-operational-barriers-may-be-slowing-adoption-low-dose-mri-contrast-agents",
+      "date": "2026-12-05",
+      "decision": "scored but not re-drafted (dedupOk=false) -- off-core modality (MRI contrast agents, not CT/reporting workflow); the 'adoption barriers for new imaging tech' framing has already run twice (diagnostic-ultrasound-systems-capital-allocation, mri-motion-artifact-operational-cost); un-integrated backlog draft low-dose-mri-contrast-adoption-barriers still has an unresolved self-contradiction on availability dates."
     }
   ]
 }
