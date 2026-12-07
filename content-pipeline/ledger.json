@@ -795,6 +795,13 @@
       "source": "",
       "date": "2026-12-05",
       "approved": "2026-12-05 founder-approved via telegram bot"
+    },
+    {
+      "slug": "pregnancy-brain-mri-incidental-findings",
+      "topic": "'Pregnancy Brain' on MRI: What Reports Should Say",
+      "source": "",
+      "date": "2026-12-07",
+      "approved": "2026-12-07 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7585,6 +7592,116 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/imaging-contrast/cost-operational-barriers-may-be-slowing-adoption-low-dose-mri-contrast-agents",
       "date": "2026-12-05",
       "decision": "scored but not re-drafted (dedupOk=false) -- off-core modality (MRI contrast agents, not CT/reporting workflow); the 'adoption barriers for new imaging tech' framing has already run twice (diagnostic-ultrasound-systems-capital-allocation, mri-motion-artifact-operational-cost); un-integrated backlog draft low-dose-mri-contrast-adoption-barriers still has an unresolved self-contradiction on availability dates."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-06",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/california-appeals-its-supreme-court-seeking-charge-income-taxes-out-state-teleradiologist",
+      "date": "2026-12-06",
+      "decision": "scored but not re-drafted (dedupOk=false) -- exact-URL repeat of 2026-12-04/12-05 item. Two publish-ready drafts already exist unintegrated (teleradiologist-multi-state-income-tax: gate ready/factcheck pass 11/11; teleradiologist-tax-ic-staffing-risk: narrower 1099-vs-W2 framing, gate needs-human). No third commission made; awaiting a founder pick-and-publish of one of the two existing drafts."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/us-house-passes-radiologist-backed-bill-cut-red-tape-medicare-advantage",
+      "date": "2026-12-06",
+      "decision": "scored but not re-drafted (dedupOk=false) -- same bill/thesis as published radiology-prior-authorization-imaging-throughput (2026-07-03) and a 2026-12-04 draft that gate-REJECTED on a misstated ACR/RBMA stat. Today's 'House passed, now Senate' detail is only a procedural update; at most worth a short addendum to the existing published article, not a standalone piece."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/ct-derived-fat-quality-biomarkers-linked-cardiovascular-kidney-metabolic-syndrome",
+      "date": "2026-12-06",
+      "decision": "dropped -- exact article already published 2026-12-05 as ct-scan-for-visceral-fat-ckm-syndrome. No new angle available; topic fully spent."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+      "date": "2026-12-06",
+      "decision": "disqualified -- HARD TOPIC RULE (no-competitor-airtime). Names Aidoc, Radiology Partners, and Harrison.ai's FDA breakthrough status directly; no viable vendor-blind reframe (reconfirmed, originally disqualified 2026-12-04)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-assisted-drafting-boosts-radiologists-thyroid-report-completeness-50-radnet-claims",
+      "date": "2026-12-06",
+      "decision": "disqualified -- HARD TOPIC RULE. Self-reported RadNet/DeepHealth product-capability claim at RSNA = single-vendor competitor airtime (reconfirmed, originally disqualified 2026-12-04)."
+    },
+    {
+      "url": "https://radiologybusiness.com/patients-sue-simonmed-imaging-claiming-website-trackers-infringed-their-privacy",
+      "date": "2026-12-06",
+      "decision": "dropped -- already published 2026-12-04 as pixel-tracking-lawsuit-healthcare-websites (8/8 claims verified)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/imaging-contrast/cost-operational-barriers-may-be-slowing-adoption-low-dose-mri-contrast-agents",
+      "date": "2026-12-06",
+      "decision": "scored but not re-drafted (dedupOk=false) -- off-core modality (MRI contrast, not CT/reporting workflow); 'adoption barriers for new imaging tech' framing already run twice (ultrasound, MRI motion artifact). Existing unintegrated draft low-dose-mri-contrast-adoption-barriers still has an unresolved factcheck self-contradiction."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/nuclear-medicine-experts-update-cardiac-pet-protocol-guidance-1st-time-decade",
+      "date": "2026-12-06",
+      "decision": "dropped -- off-core PET/nuclear-medicine modality; prior draft cardiac-pet-imaging-protocol-update was REJECTED on deep-verify 2026-12-03."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/acr-urges-medicare-change-coverage-rules-peripheral-nerve-procedures",
+      "date": "2026-12-06",
+      "decision": "dropped -- off-core interventional-radiology Medicare-coverage advocacy, no CT-reporting/AI/workflow tie-in (reconfirmed, originally dropped 2026-12-04)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/80-patients-respond-well-image-guided-pain-procedure-after-knee-replacement-study-finds",
+      "date": "2026-12-06",
+      "decision": "dropped -- orthopedic/IR pain-management clinical study, no CT-reporting/AI tie-in for xAID's B2B audience (reconfirmed, originally dropped 2026-12-04)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/carolyn-meltzer-md-named-rsna-president",
+      "date": "2026-12-06",
+      "decision": "dropped -- personnel/leadership announcement, no CT-reporting-workflow or SEO angle (reconfirmed, originally dropped 2026-12-03)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/us-house-passes-radiologist-backed-bill-cut-red-tape-medicare-advantage",
+      "date": "2026-12-07",
+      "decision": "drafted -> prior-authorization-reform-reporting-capacity-checklist (gate needs-human, factcheck fix-needed -- 2 sub-claims re-fixed in-draft: an unsupported 'specific denial reasons' bullet removed, a false transparency-phase-in claim corrected against govinfo.gov bill text, AMA stat re-sourced to the correct May 2026 release). High cannibalization risk vs published radiology-prior-authorization-imaging-throughput (2026-07-03, same bill/thesis/table device) -- 4th time this exact H.R.3514 angle has been surfaced (2026-12-04 reject, 2026-12-05 skip, 2026-12-06 skip, today drafted anyway). Draft's own approval sheet says DO NOT auto-publish, flag for founder strategy call on cannibalization. NOT selected for today's autorun pick. Left un-integrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/california-appeals-its-supreme-court-seeking-charge-income-taxes-out-state-teleradiologist",
+      "date": "2026-12-07",
+      "decision": "scored but not re-drafted (dedupOk=false) -- same underlying case (Garcia-Rojas) as two already-drafted, un-integrated pieces (teleradiologist-multi-state-income-tax, gate ready/factcheck pass; teleradiologist-tax-ic-staffing-risk, needs-human); a third redraft was explicitly declined 2026-12-06. No DataForSEO volume. Recommend publishing one of the existing drafts instead of commissioning a new angle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/pregnancy-brain-can-persist-2-years-postpartum-imaging-data-show",
+      "date": "2026-12-07",
+      "decision": "drafted -> pregnancy-brain-mri-incidental-findings (gate needs-human, factcheck PASS 10/10 claims). Reframed as a research-breakdown in xAID's incidental-findings cluster. needs-human only for a modality-fit judgment call (brain MRI, not CT) -- no cannibalization, no competitor issue, clean facts. CHOSEN & PUBLISHED today: integrated into the 4-file contract (dateIso 2026-12-07), selected over prior-authorization-reform-reporting-capacity-checklist (high cannibalization, draft itself flagged DO NOT auto-publish) and peripheral-nerve-procedure-medicare-coverage (weaker fit, factcheck fix-needed, previously dropped twice for off-core topic)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/acr-urges-medicare-change-coverage-rules-peripheral-nerve-procedures",
+      "date": "2026-12-07",
+      "decision": "drafted -> peripheral-nerve-procedure-medicare-coverage (gate needs-human, factcheck fix-needed -- all 11 claims + quote actually supported, only fix was a FAQ/JSON-LD apostrophe mismatch; residual 1-day source-date discrepancy, low stakes). Reverses two prior drops (2026-12-04, 2026-12-06) of this same source as 'off-core interventional-radiology, no CT-reporting tie-in' via a constructed Medicare-coverage-patchwork angle. NOT selected for today's autorun pick (weaker fit/SEO than the pregnancy-brain pick). Left un-integrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/new-lantern-raises-55m-expand-ai-native-radiology-workflow-platform",
+      "date": "2026-12-07",
+      "decision": "dropped pre-draft -- DISQUALIFIED under the HARD TOPIC RULE (competitor-adjacent AI-native radiology workflow vendor funding round announcement)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-assisted-drafting-boosts-radiologists-thyroid-report-completeness-50-radnet-claims",
+      "date": "2026-12-07",
+      "decision": "dropped pre-draft -- reconfirmed disqualified (previously 2026-12-04, 2026-12-06) under the HARD TOPIC RULE: self-reported RadNet/DeepHealth product-capability claim is single-vendor competitor airtime."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+      "date": "2026-12-07",
+      "decision": "dropped pre-draft -- reconfirmed disqualified (previously 2026-12-04, 2026-12-06): names Aidoc, Radiology Partners, and Harrison.ai directly, HARD TOPIC RULE, no viable vendor-blind reframe."
+    },
+    {
+      "url": "https://radiologybusiness.com/patients-sue-simonmed-imaging-claiming-website-trackers-infringed-their-privacy",
+      "date": "2026-12-07",
+      "decision": "dropped -- exact duplicate, already published 2026-12-04 as pixel-tracking-lawsuit-healthcare-websites."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/management/education-training/neurointerventional-radiologist-named-dean-uvas-medical-school",
+      "date": "2026-12-07",
+      "decision": "dropped -- pure personnel/appointment announcement, no reporting/AI/reimbursement/workflow angle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/80-patients-respond-well-image-guided-pain-procedure-after-knee-replacement-study-finds",
+      "date": "2026-12-07",
+      "decision": "dropped -- ortho/pain-management procedure study, off-topic for a CT diagnostic-reporting audience."
     }
   ]
 }

@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/pregnancy-brain-mri-incidental-findings/",
       "/blog/ct-scan-for-visceral-fat-ckm-syndrome/",
       "/blog/pixel-tracking-lawsuit-healthcare-websites/",
       "/blog/acr-ai-accreditation-vendor-selection/",

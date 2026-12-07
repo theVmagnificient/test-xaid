@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'pregnancy-brain-mri-incidental-findings',
+    title: "'Pregnancy Brain' on MRI: What Reports Should Say",
+    excerpt: 'RSNA data show pregnancy brain fluid changes can persist 2 years postpartum. What it means for reporting incidental brain findings in women of reproductive age.',
+    date: 'December 7, 2026',
+    dateIso: '2026-12-07',
+    category: 'Incidental Findings',
+    readingTime: 7,
+    keywords: ["pregnancy brain", "postpartum brain MRI", "perivascular spaces", "incidental brain findings", "glymphatic system pregnancy", "incidental findings reporting"],
+  },
+  {
     slug: 'ct-scan-for-visceral-fat-ckm-syndrome',
     title: 'CT Fat Quality: A New Opportunistic CKM Biomarker',
     excerpt: "A 23,020-patient RSNA 2026 study shows CT fat density, not volume, tracks CKM syndrome stage — a biomarker every routine abdominal CT already contains.",
