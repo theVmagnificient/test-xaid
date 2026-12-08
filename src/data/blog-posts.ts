@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hospital-cyberattack-radiology-reporting-continuity',
+    title: 'A Hospital Cyberattack Shut Down Imaging for 5+ Weeks. The Real Gap Was Reporting Continuity',
+    excerpt: "A New Hampshire hospital's radiology and lab services have been suspended for more than five weeks after a cyberattack. The slower failure wasn't IT recovery — it was having no backup reporting pathway when the primary systems went down.",
+    date: 'December 8, 2026',
+    dateIso: '2026-12-08',
+    category: 'Market & Policy',
+    readingTime: 8,
+    keywords: ["hospital cyberattack", "radiology reporting continuity", "teleradiology business continuity", "ransomware imaging downtime", "ambulance diversion cyberattack"],
+  },
+  {
     slug: 'pregnancy-brain-mri-incidental-findings',
     title: "'Pregnancy Brain' on MRI: What Reports Should Say",
     excerpt: 'RSNA data show pregnancy brain fluid changes can persist 2 years postpartum. What it means for reporting incidental brain findings in women of reproductive age.',

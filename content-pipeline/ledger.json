@@ -802,6 +802,13 @@
       "source": "",
       "date": "2026-12-07",
       "approved": "2026-12-07 founder-approved via telegram bot"
+    },
+    {
+      "slug": "hospital-cyberattack-radiology-reporting-continuity",
+      "topic": "A Hospital Cyberattack Shut Down Imaging for 5+ Weeks. The Real Gap Was Reporting Continuity",
+      "source": "",
+      "date": "2026-12-08",
+      "approved": "2026-12-08 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7702,6 +7709,26 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/80-patients-respond-well-image-guided-pain-procedure-after-knee-replacement-study-finds",
       "date": "2026-12-07",
       "decision": "dropped -- ortho/pain-management procedure study, off-topic for a CT diagnostic-reporting audience."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/health-it/cybersecurity/imaging-services-remain-suspended-5-weeks-after-cyber-incident-new-hampshire-hospital",
+      "date": "2026-12-08",
+      "decision": "drafted -> hospital-cyberattack-radiology-reporting-continuity (gate needs-human, factcheck fix-needed -- 2 citation/precision issues fixed in-draft: swapped a misattributed NHPR citation to the correct Ledger-Transcript source for the Nov 8/9 dates, and removed an unsupported 'validated' overreach not present in the source). Dedup clean -- no live xAID article covers this incident or the reporting-continuity-vs-IT-recovery angle. CHOSEN & PUBLISHED today: integrated into the 4-file contract (dateIso 2026-12-08), selected over bracco-contrast-plant-supply-chain-insurance (same-day sibling, factcheck PASS but cannibalizationRisk HIGH against an already-approved unpublished duplicate-thesis draft) and acr-outlines-healthcare-policy-priorities-and-radiology-outlook-2027 (dedupOk=false). Note: a 2026-08-19 unintegrated draft (network-outage-radiology-reporting-continuity.tsx) argues a similar reporting-continuity thesis with different evidence (Nile survey, 2021 HSE ransomware, 2023 Turkey earthquakes) -- left for founder review on possible consolidation/retirement."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/bracco-imaging-acquires-pfizer-property-46m-it-advances-plans-contrast-manufacturing-facility",
+      "date": "2026-12-08",
+      "decision": "drafted -> bracco-contrast-plant-supply-chain-insurance (gate needs-human, factcheck PASS 7/7 claims, editorially clean). NOT selected for today's autorun pick: cannibalizationRisk HIGH -- an already-approved sibling draft (contrast-media-shortage-manufacturing-vs-reporting-bottleneck.tsx, ledger-logged 2026-10-31, gate ready, factcheck 9/9 pass) covers the identical Bracco Sanford $230M Project Sunshine plant story/thesis and is still sitting unpublished in drafts/ -- publishing this new land-deal-hook version alongside it would be duplicate content. Left un-integrated in drafts/; founder should pick one hook (land-deed-closing vs. original-announcement) and retire the other."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/acr-outlines-healthcare-policy-priorities-and-radiology-outlook-2027",
+      "date": "2026-12-08",
+      "decision": "scored but not drafted (dedupOk=false) -- overlaps thematically with at least 4 already-published 2027-policy articles (site-neutral-payments-imaging, mips-value-pathways-radiology, 2027-medicare-physician-fee-schedule-radiology, medicare-national-coverage-determination-reform); a tightly-scoped 'what's genuinely new' synthesis angle could work in the future but wasn't attempted today. Zero measurable keyword demand for the ACR-specific term. Not selected."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+      "date": "2026-12-08",
+      "decision": "dropped pre-draft -- reconfirmed disqualified (previously 2026-12-04, 2026-12-06, 2026-12-07): names Aidoc, Radiology Partners, and Harrison.ai directly, HARD TOPIC RULE, no viable vendor-blind reframe."
     }
   ]
 }
