@@ -809,6 +809,13 @@
       "source": "",
       "date": "2026-12-08",
       "approved": "2026-12-08 founder-approved via telegram bot"
+    },
+    {
+      "slug": "ai-credentialing-privileging-radiology",
+      "topic": "AI Credentialing in Radiology: Why Models Need Privileging, Not Just FDA Clearance",
+      "source": "",
+      "date": "2026-12-09",
+      "approved": "2026-12-09 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -7729,6 +7736,61 @@
       "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
       "date": "2026-12-08",
       "decision": "dropped pre-draft -- reconfirmed disqualified (previously 2026-12-04, 2026-12-06, 2026-12-07): names Aidoc, Radiology Partners, and Harrison.ai directly, HARD TOPIC RULE, no viable vendor-blind reframe."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/radiology-experts-call-ai-credentialing-and-privileging",
+      "date": "2026-12-09",
+      "decision": "drafted -> ai-credentialing-privileging-radiology (gate ready, factcheck fix-needed -- 2 issues fixed in-draft: restored dropped clause in Dr. Wald quote, removed unsupported 'healthcare consultant' descriptor for Robert C. Heist). Dedup clean, novel model-specific-privileging angle distinct from published acr-ai-accreditation-vendor-selection. CHOSEN & PUBLISHED today: integrated into the 4-file contract (dateIso 2026-12-09), selected over aneurysm-growth-rate-ai-3d-measurement (also ready/fix-needed, lower fitScore 7 vs 9) and interventional-radiology-device-market-trends (weak fit, device M&A not diagnostic-AI)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
+      "date": "2026-12-09",
+      "decision": "drafted -> aneurysm-growth-rate-ai-3d-measurement (gate ready, factcheck fix-needed -- 3 fixes applied: corrected Bazan quote, HARD CLAIM RULE FAQ phrasing fixed to 'ready to sign'). Not selected for today's autorun pick (lower fitScore 7 vs 9 for ai-credentialing-privileging-radiology). Left un-integrated in drafts/ for future selection."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/godfather-ai-walks-back-viral-claims-ai-will-replace-radiologists",
+      "date": "2026-12-09",
+      "decision": "scored but not drafted (dedupOk=false) -- topic already owned by published will-ai-replace-radiologists explainer; would need a clearly distinct staffing-decision angle to avoid rehash. Not attempted today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/bracco-imaging-acquires-pfizer-property-46m-it-advances-plans-contrast-manufacturing-facility",
+      "date": "2026-12-09",
+      "decision": "scored but not drafted (dedupOk=false) -- overlaps with already-published ct-contrast-shortage-cost-length-of-stay and an unpublished sibling draft on the same Bracco Sanford plant story. Not selected."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/top-10-employers-radiologist-pay",
+      "date": "2026-12-09",
+      "decision": "scored but not drafted (dedupOk=false) -- third cut of the same Marit Health compensation dataset already covered twice (radiologist-salary-transparency-2026, best-metro-areas-for-radiologists-2026). Not selected."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/mergers-and-acquisitions/merit-medical-acquire-interventional-radiology-product-line-boston-scientific-750m",
+      "date": "2026-12-09",
+      "decision": "drafted -> interventional-radiology-device-market-trends (gate ready, factcheck fix-needed -- 2 misattributed citations corrected, meta description shortened). Not selected for today's autorun pick (low fitScore 3 -- IR therapeutic-device M&A, not diagnostic CT reporting/AI). Left un-integrated in drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/couple-faces-total-22-years-prison-over-whole-body-imaging-scam",
+      "date": "2026-12-09",
+      "decision": "scored but not drafted (fitScore 3, seoScore 1) -- consumer-fraud/legal story with no organic search demand, off-core-thesis for xAID's B2B reporting-AI buyer. Not selected."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/new-lantern-raises-55m-expand-ai-native-radiology-workflow-platform",
+      "date": "2026-12-09",
+      "decision": "dropped pre-draft -- HARD TOPIC RULE, direct AI-native radiology workflow competitor funding round; same rule that killed radiology-care-navigation-software. No viable vendor-blind reframe."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/health-it/cybersecurity/imaging-services-remain-suspended-5-weeks-after-cyber-incident-new-hampshire-hospital",
+      "date": "2026-12-09",
+      "decision": "dropped pre-draft -- same New Hampshire hospital cyberattack story already covered by the published hospital-cyberattack-radiology-reporting-continuity article. Duplicate."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/pregnancy-brain-can-persist-2-years-postpartum-imaging-data-show",
+      "date": "2026-12-09",
+      "decision": "dropped pre-draft -- same core topic as the already-published pregnancy-brain-mri-incidental-findings article. Duplicate."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/management/education-training/neurointerventional-radiologist-named-dean-uvas-medical-school",
+      "date": "2026-12-09",
+      "decision": "scored but not drafted (fitScore 1, seoScore 0) -- personnel/appointment news with no reporting-workflow, AI, or market-policy angle relevant to xAID. Not selected."
     }
   ]
 }

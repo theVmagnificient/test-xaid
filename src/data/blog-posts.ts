@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ai-credentialing-privileging-radiology',
+    title: 'AI Credentialing in Radiology: Why Models Need Privileging, Not Just FDA Clearance',
+    excerpt: "A December 8 JACR editorial argues radiology's AI governance has a missing rung: evaluating each model the way hospitals already evaluate each physician — not a one-time FDA clearance, and not a facility-wide accreditation badge, but ongoing, model-specific privileging.",
+    date: 'December 9, 2026',
+    dateIso: '2026-12-09',
+    category: 'Market & Policy',
+    readingTime: 8,
+    keywords: ["ai credentialing", "AI privileging radiology", "JACR editorial AI governance", "radiology AI oversight committee", "AI vendor contract credentialing"],
+  },
+  {
     slug: 'hospital-cyberattack-radiology-reporting-continuity',
     title: 'A Hospital Cyberattack Shut Down Imaging for 5+ Weeks. The Real Gap Was Reporting Continuity',
     excerpt: "A New Hampshire hospital's radiology and lab services have been suspended for more than five weeks after a cyberattack. The slower failure wasn't IT recovery — it was having no backup reporting pathway when the primary systems went down.",
