@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'medicare-advantage-imaging-denial-overturn-rate',
+    title: '21% of Medicare Advantage Imaging Denials Overturned',
+    excerpt: "Independent reviewers overturn 21% of Medicare Advantage imaging prior-auth denials, 5.5x the rate for other services. What it means for imaging providers.",
+    date: 'December 11, 2026',
+    dateIso: '2026-12-11',
+    category: 'Market & Policy',
+    readingTime: 7,
+    keywords: ["medicare advantage imaging prior authorization denial", "imaging prior authorization overturn rate", "medicare advantage denial appeal", "advanced imaging prior authorization"],
+  },
+  {
     slug: 'ai-credentialing-privileging-radiology',
     title: 'AI Credentialing in Radiology: Why Models Need Privileging, Not Just FDA Clearance',
     excerpt: "A December 8 JACR editorial argues radiology's AI governance has a missing rung: evaluating each model the way hospitals already evaluate each physician — not a one-time FDA clearance, and not a facility-wide accreditation badge, but ongoing, model-specific privileging.",
