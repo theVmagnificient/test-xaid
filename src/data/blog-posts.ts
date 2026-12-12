@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'teleradiology-malpractice-insurance',
+    title: 'A Teleradiologist Read Two CT Scans in 5 Minutes. An Appeals Court Just Upheld the $15.5M Verdict.',
+    excerpt: "A Georgia appeals court upheld a $15.5M verdict over an abbreviated CT read. What it means for teleradiology malpractice insurance and read-time liability.",
+    date: 'December 12, 2026',
+    dateIso: '2026-12-12',
+    category: 'Risk & Liability',
+    readingTime: 8,
+    keywords: ["teleradiology malpractice insurance", "teleradiology malpractice lawsuit", "radiology read time liability", "abbreviated CT read", "radiology gross negligence"],
+  },
+  {
     slug: 'medicare-advantage-imaging-denial-overturn-rate',
     title: '21% of Medicare Advantage Imaging Denials Overturned',
     excerpt: "Independent reviewers overturn 21% of Medicare Advantage imaging prior-auth denials, 5.5x the rate for other services. What it means for imaging providers.",
