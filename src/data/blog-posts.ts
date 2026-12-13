@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'state-ai-regulation-imaging-compliance-checklist',
+    title: 'State AI Rules Are Arriving Before Federal Ones: A Checklist for Imaging AI Buyers',
+    excerpt: 'States already require AI disclosure and limit AI-only coverage denials while federal rules stay drafts. A checklist for imaging AI buyers.',
+    date: 'December 13, 2026',
+    dateIso: '2026-12-13',
+    category: 'Market & Policy',
+    readingTime: 8,
+    keywords: ["ai regulation in healthcare", "state ai law healthcare", "ai disclosure imaging", "ai liability radiology", "imaging AI vendor compliance"],
+  },
+  {
     slug: 'teleradiology-malpractice-insurance',
     title: 'A Teleradiologist Read Two CT Scans in 5 Minutes. An Appeals Court Just Upheld the $15.5M Verdict.',
     excerpt: "A Georgia appeals court upheld a $15.5M verdict over an abbreviated CT read. What it means for teleradiology malpractice insurance and read-time liability.",

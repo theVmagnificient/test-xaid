@@ -830,6 +830,13 @@
       "source": "",
       "date": "2026-12-12",
       "approved": "2026-12-12 founder-approved via telegram bot"
+    },
+    {
+      "slug": "state-ai-regulation-imaging-compliance-checklist",
+      "topic": "State AI Rules Are Arriving Before Federal Ones: A Checklist for Imaging AI Buyers",
+      "source": "",
+      "date": "2026-12-13",
+      "approved": "2026-12-13 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8001,6 +8008,92 @@
       "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
       "date": "2026-12-12",
       "decision": "ingested but filtered pre-score -- wearable-derived cardiac monitoring study, not imaging/radiology reporting. Not scored."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/patient-care/referrers-read-much-more-imaging-reports-radiologists-think-survey",
+      "date": "2026-12-13",
+      "decision": "scored but not drafted (fitScore 8, seoScore 4) -- highest fit/interest in today's batch but already drafted 2026-12-11/12 (radiology-report-communication-gap, factcheck pass, un-integrated); not re-drafted a 3rd time. Scorer proposed a narrower report-structure/readability reframe as a future distinct angle if the team wants to commission a non-duplicate."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/states-are-writing-their-own-playbook-as-federal-health-ai-rules-remain-mur/876731/",
+      "date": "2026-12-13",
+      "decision": "drafted and SELECTED FOR PUBLISH (state-ai-regulation-imaging-compliance-checklist) -- gate ready, factcheck fix-needed (2 issues fixed in-draft: a stitched quote misattributed to Randi Seigel was split into correctly-sourced paraphrase + the 'little indication of what's next federally' fragment re-attributed to Ali Hartley; ACR 'nine bills across six states' miscount corrected to eight states everywhere it appeared, plus added the dropped New Hampshire to the checklist's state list). Clean survivor scored twice before (2026-12-11/12) but never drafted; genuinely fresh angle vs. published federal-AI-governance pieces, low cannibalization risk. Integrated into the 4-file contract 2026-12-13.",
+      "fileName": "state-ai-regulation-imaging-compliance-checklist.tsx"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/study-identifies-ct-changes-preceding-smoking-related-interstitial-lung-disease",
+      "date": "2026-12-13",
+      "decision": "scored but not drafted (fitScore 7, seoScore 5) -- draft already exists (interstitial-lung-disease-ct-findings-smokers, gate ready, factcheck fix-needed, not selected 2026-12-12). Scorer proposed an incidental/opportunistic-finding reframe (tying to xAID's incidental-findings content cluster) as a distinct future angle rather than re-writing the shelved draft."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/canon-uses-ai-automate-tavr-measurements-amid-growing-cardiac-ct-demand",
+      "date": "2026-12-13",
+      "decision": "drafted (tavr-planning-ai-reporting-bottleneck) -- gate ready, factcheck fix-needed (1 issue fixed in-draft: a U-Net/spatial-classification-network architecture detail misattributed to the FDA filing, re-attributed to Canon's own technical case-study PDF). NOT SELECTED FOR PUBLISH: disqualified under the founder's HARD TOPIC RULE (no competitor/competitor-adjacent-vendor airtime, 2026-08-11) -- the entire piece is built around Canon's TAVR Assist+ FDA clearance and case-study results, i.e. a vendor product launch, even though every fact in it checks out clean. Flagging explicitly so this angle is not re-surfaced as a drafting candidate on fit/SEO scores alone in future runs without the same disqualifier being re-applied. Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/unitedhealthcare-drops-site-service-reviews-advanced-imaging",
+      "date": "2026-12-13",
+      "decision": "scored but not drafted (fitScore 6, seoScore 4) -- high cannibalization risk, already produced two unpublished drafts (advanced-imaging-prior-authorization-outpatient-capacity, unitedhealthcare-site-of-service-review-imaging) and overlaps two LIVE published prior-auth pieces. Not drafted a 3rd time this run."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/medicaid-cuts-could-create-growing-uncompensated-care-challenge-radiology-practices",
+      "date": "2026-12-13",
+      "decision": "scored but not drafted (fitScore 6, seoScore 3) -- ledger's own prior scoring (2026-12-12, fitScore 7) already flagged this as a variation on several already-published reimbursement-pressure pieces; lowest-priority survivor in today's pool, not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-risk-stratification-helps-target-women-likely-benefit-breast-mri",
+      "date": "2026-12-13",
+      "decision": "scored but not drafted (fitScore 4, seoScore 6) -- weakest fit in today's batch (off xAID's core CT modality); already drafted 2026-12-11 (breast-mri-risk-stratification-ai, not selected). Not re-drafted; scorer noted the adjacent head keyword ('breast cancer screening with mri', 1,300/mo) as SEO upside if a distinct capacity-crunch reframe is ever commissioned."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/21-medicare-advantage-denials-advanced-imaging-overturned-independent-review",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window (still within last-4-days RSS feed) -- already drafted and published 2026-12-11 as medicare-advantage-imaging-denial-overturn-rate. Filtered pre-score as a duplicate of a published topic."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/appeals-court-upholds-16m-verdict-over-teleradiologists-abbreviated-ct-read",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already drafted and published 2026-12-12 as teleradiology-malpractice-insurance. Filtered pre-score as a duplicate of a published topic."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/university-florida-health-promises-shorter-imaging-wait-times-after-inking-new-joint-venture",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-10/12 (dedupOk false, cannibalization risk against published radiology-practice-consolidation-wait-times and radiology-joint-venture-ai-vendor-control). Filtered pre-score as a duplicate evaluation."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/mri-safety-concerns-driven-increasing-clinical-complexity-survey-says",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-10/12 (fitScore 3, off-core modality). Filtered pre-score as a duplicate evaluation."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/cleerly-countersues-heartflow-over-alleged-false-marketing-anticompetitive-pricing",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-10/12 (HARD TOPIC RULE risk, names two competitor-adjacent CT cardiac-imaging-AI vendors in a vendor dispute). Filtered pre-score as a duplicate evaluation."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-issues-recall-interventional-fluoro-systems-due-radiation-safety-risk",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-12 (interventional fluoroscopy hardware recall, off-core-thesis for xAID's CT reporting-AI positioning). Filtered pre-score, not scored."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-12 (consumer lab-results/ChatGPT integration, not CT/radiology reporting). Filtered pre-score, not scored."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-12 (at-home diagnostic patch, not imaging/radiology reporting). Filtered pre-score, not scored."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
+      "date": "2026-12-13",
+      "decision": "re-surfaced in today's ingest window -- already seen 2026-12-12 (wearable-derived cardiac monitoring study, not imaging/radiology reporting). Filtered pre-score, not scored."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-13",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
     }
   ]
 }
