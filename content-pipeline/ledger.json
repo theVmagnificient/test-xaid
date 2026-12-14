@@ -837,6 +837,13 @@
       "source": "",
       "date": "2026-12-13",
       "approved": "2026-12-13 founder-approved via telegram bot"
+    },
+    {
+      "slug": "how-referring-physicians-read-radiology-reports",
+      "topic": "How Referring Physicians Actually Read Radiology Reports — Radiologists Guess Wrong",
+      "source": "",
+      "date": "2026-12-14",
+      "approved": "2026-12-14 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8094,6 +8101,51 @@
       "topic": "evergreen keyword backlog (autonomous run)",
       "date": "2026-12-13",
       "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-14",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/patient-care/referrers-read-much-more-imaging-reports-radiologists-think-survey",
+      "date": "2026-12-14",
+      "decision": "drafted (how-referring-physicians-read-radiology-reports, fitScore 8, seoScore 5) -- gate ready, fact-check fix-needed (2 fixes applied, no fabrication). SELECTED for publish today: highest fit+interest score of the batch, pure research/survey topic, directly supports structured-reporting value prop, no competitor-airtime risk."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/rad-partners-everlight-radiology-ceos-discuss-global-expansion-rsna-2026",
+      "date": "2026-12-14",
+      "decision": "drafted (teleradiology-goes-global-independent-radiology-groups, fitScore 8, seoScore 4) -- gate ready, fact-check fix-needed (5 fixes applied: numeric contradiction, invented Mexico-specific exception, CEO misattribution). NOT selected for publish: centers on another company's (Rad Partners/Everlight) $715M M&A deal -- too close to the founder's no-competitor-airtime disqualifier even though neither is a named AI vendor. Draft left unintegrated in content-pipeline/drafts/ for human reconsideration."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/patient-care/electronic-scooter-accidents-and-related-imaging-are-rise-radiologists-say",
+      "date": "2026-12-14",
+      "decision": "drafted (electric-scooter-accidents-ct-scan-emergency-room, fitScore 6, seoScore 6) -- gate ready, fact-check fix-needed (3 precision fixes applied, no fabrication). NOT selected for publish today: lower fit/interest score than the chosen referring-physicians-survey draft. Draft left unintegrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-practice-warns-ai-job-interview-scam",
+      "date": "2026-12-14",
+      "decision": "scored but not drafted (fitScore 6, seoScore 6) -- distinct from existing vendor-scam/WFH-survey pieces but audience skews job-seeker rather than buyer-side; not in today's top-3 draft slots."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-risk-stratification-helps-target-women-likely-benefit-breast-mri",
+      "date": "2026-12-14",
+      "decision": "scored but not drafted (fitScore 7, seoScore 4) -- distinct risk-stratification-driven-volume angle vs. existing breast-imaging pieces, but not in today's top-3 draft slots."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/canon-uses-ai-automate-tavr-measurements-amid-growing-cardiac-ct-demand",
+      "date": "2026-12-14",
+      "decision": "scored but not drafted (fitScore 6, seoScore 3) -- single-vendor product/measurement-automation story, moderate fit, not in today's top-3 draft slots."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+      "date": "2026-12-14",
+      "decision": "scored but not drafted (fitScore 5, seoScore 3) -- lab-test data rather than imaging, weaker direct fit, thin keyword volume, not in today's top-3 draft slots."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-issues-recall-interventional-fluoro-systems-due-radiation-safety-risk",
+      "date": "2026-12-14",
+      "decision": "filtered pre-score (dedupOk false, fitScore 4, seoScore 2) -- near-duplicate in genre: device-recall-as-vendor-diligence template already run three times this year with stronger CT-specific hooks; also a modality mismatch (interventional fluoroscopy, not CT). Not drafted."
     }
   ]
 }

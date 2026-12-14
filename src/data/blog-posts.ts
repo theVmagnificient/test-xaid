@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-referring-physicians-read-radiology-reports',
+    title: 'How Referring Physicians Actually Read Radiology Reports — Radiologists Guess Wrong',
+    excerpt: 'A 1,000+ physician survey across 13 specialties found 73% of medical physicians and 66% of surgeons read the entire radiology report — but only 10% of radiologists assumed they did.',
+    date: 'December 14, 2026',
+    dateIso: '2026-12-14',
+    category: 'Radiology Reporting',
+    readingTime: 7,
+    keywords: ["how referring physicians read radiology reports", "radiology report reading behavior", "structured radiology reports", "radiology report clarity", "referring clinician survey"],
+  },
+  {
     slug: 'state-ai-regulation-imaging-compliance-checklist',
     title: 'State AI Rules Are Arriving Before Federal Ones: A Checklist for Imaging AI Buyers',
     excerpt: 'States already require AI disclosure and limit AI-only coverage denials while federal rules stay drafts. A checklist for imaging AI buyers.',
