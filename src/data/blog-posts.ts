@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'radiologist-turnaround-time-performance-metric',
+    title: 'Is Turnaround Time a Fair Way to Score Radiologists? A New Study Says No',
+    excerpt: 'A 52,940-exam study found resident and fellow CT turnaround times looked 20%+ longer after adjustment — but the effect vanished under sensitivity analysis.',
+    date: 'December 15, 2026',
+    dateIso: '2026-12-15',
+    category: 'Operations',
+    readingTime: 7,
+    keywords: ["radiologist turnaround time metric", "CT reporting turnaround time", "radiologist performance evaluation", "resident vs attending turnaround time"],
+  },
+  {
     slug: 'how-referring-physicians-read-radiology-reports',
     title: 'How Referring Physicians Actually Read Radiology Reports — Radiologists Guess Wrong',
     excerpt: 'A 1,000+ physician survey across 13 specialties found 73% of medical physicians and 66% of surgeons read the entire radiology report — but only 10% of radiologists assumed they did.',

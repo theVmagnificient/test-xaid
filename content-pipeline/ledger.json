@@ -844,6 +844,13 @@
       "source": "",
       "date": "2026-12-14",
       "approved": "2026-12-14 founder-approved via telegram bot"
+    },
+    {
+      "slug": "radiologist-turnaround-time-performance-metric",
+      "topic": "Is Turnaround Time a Fair Way to Score Radiologists? A New Study Says No",
+      "source": "",
+      "date": "2026-12-15",
+      "approved": "2026-12-15 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8146,6 +8153,41 @@
       "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-issues-recall-interventional-fluoro-systems-due-radiation-safety-risk",
       "date": "2026-12-14",
       "decision": "filtered pre-score (dedupOk false, fitScore 4, seoScore 2) -- near-duplicate in genre: device-recall-as-vendor-diligence template already run three times this year with stronger CT-specific hooks; also a modality mismatch (interventional fluoroscopy, not CT). Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/study-questions-use-ct-turnaround-times-evaluate-radiologist-performance",
+      "date": "2026-12-15",
+      "decision": "drafted (fitScore 8, seoScore 5) -- distinct angle from 3 existing TAT pieces (TAT as a flawed training-level performance metric); fact-check pass, gate ready; CHOSEN for publication as radiologist-turnaround-time-performance-metric."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/new-data-highlight-often-overlooked-technologist-needs-radiology-workforce-planning",
+      "date": "2026-12-15",
+      "decision": "drafted (fitScore 6, seoScore 4) -- RVU-undercount angle distinct from published MRI-tech shortage piece; fact-check pass, gate ready; drafted as radiology-staffing-models-rvu-undercount but not selected today (lower score than TAT draft)."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/siemens-healthineers-reaches-agreement-to-become-fully-independent/877180/",
+      "date": "2026-12-15",
+      "decision": "drafted (fitScore 5, seoScore 4) -- equipment-vendor independence story, not a competitor; fact-check pass, gate ready; drafted as siemens-healthineers-spinoff-imaging-equipment-market but not selected today (lower score than TAT draft)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-practice-warns-ai-job-interview-scam",
+      "date": "2026-12-15",
+      "decision": "re-surfaced, not drafted (fitScore 4, seoScore 3) -- same conclusion as 2026-12-14 (job-seeker audience mismatch), no new angle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/patient-care/electronic-scooter-accidents-and-related-imaging-are-rise-radiologists-say",
+      "date": "2026-12-15",
+      "decision": "re-surfaced, not re-drafted (fitScore 6, seoScore 6) -- ready-to-publish draft already exists from 2026-12-14 (electric-scooter-accidents-ct-scan-emergency-room) pending separate reconsideration; not today's pick."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/rad-partners-everlight-radiology-ceos-discuss-global-expansion-rsna-2026",
+      "date": "2026-12-15",
+      "decision": "re-surfaced, disqualified -- founder hard no-competitor-airtime rule ($715M Rad Partners/Everlight M&A deal); already rejected 2026-12-14 on the same basis."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/preoperative-mri-helps-identify-breast-cancer-patients-who-can-safely-skip-radiation",
+      "date": "2026-12-15",
+      "decision": "scored but not drafted (fitScore 3, seoScore 3) -- pure treatment-decision oncology trial, weak tie to xAID's B2B AI-CT-reporting positioning."
     }
   ]
 }
