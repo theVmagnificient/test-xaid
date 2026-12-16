@@ -851,6 +851,13 @@
       "source": "",
       "date": "2026-12-15",
       "approved": "2026-12-15 founder-approved via telegram bot"
+    },
+    {
+      "slug": "healthcare-cybersecurity-ai-attacks-imaging-vendors",
+      "topic": "RadNet's AI-Driven Cyberattacks: A Healthcare Cybersecurity Wake-Up Call for Imaging AI Vendors",
+      "source": "",
+      "date": "2026-12-16",
+      "approved": "2026-12-16 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8188,6 +8195,46 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/preoperative-mri-helps-identify-breast-cancer-patients-who-can-safely-skip-radiation",
       "date": "2026-12-15",
       "decision": "scored but not drafted (fitScore 3, seoScore 3) -- pure treatment-decision oncology trial, weak tie to xAID's B2B AI-CT-reporting positioning."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-16",
+      "decision": "no pick - backlogLow flagged (only 1 queued keyword remained: 'radiologist shortage', vol 320/KD11); agent judged it not eligible (cannibalization/duplicate risk vs. existing shortage-themed content). No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/health-it/radnet-experiencing-uptick-ai-driven-cybersecurity-intrusions",
+      "date": "2026-12-16",
+      "decision": "drafted (fitScore 7, seoScore 5, interestScore 7) -- published today as healthcare-cybersecurity-ai-attacks-imaging-vendors (gate ready, fact-check pass); selected as the single autorun pick."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix",
+      "date": "2026-12-16",
+      "decision": "drafted (fitScore 7, seoScore 4, interestScore 6) as medicare-pay-fix-radiologist-throughput -- gate ready after fix (fact-check flagged head/meta 'Congress passed' vs. House-only vote, corrected in-file); not selected today (RadNet item scored higher with a clean first-pass fact-check). Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/radiology-reimbursement-no-surprises-act-and-workforce-challenges-remain-key-policy-issues",
+      "date": "2026-12-16",
+      "decision": "drafted (fitScore 6, seoScore 3, interestScore 5) as healthcare-affordability-crisis-radiology-ai -- gate reject, fact-check fail (Health Affairs Scholar CV claim contradicted the source; corrected in-file but no re-verification run since). Not published. Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/advanced-practice-providers-increasingly-ordering-ct-lung-cancer-screening-exams",
+      "date": "2026-12-16",
+      "decision": "scored but dedupOk=false -- cannibalization risk, 4 existing published LCS-cluster articles (eligibility criteria, program-integration, mobile-fleet capacity, EHR eligibility); not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/shine-secures-over-300m-financing-isotope-facility-fusion-development",
+      "date": "2026-12-16",
+      "decision": "skipped at scoring -- nuclear-medicine isotope-facility financing, no CT-AI-reporting/workflow angle, off-topic for xAID positioning."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/breast-cancer-screening-increased-after-uspstf-lowered-recommended-starting-age",
+      "date": "2026-12-16",
+      "decision": "scored but not drafted (fitScore 3, seoScore 2, interestScore 4) -- wrong core modality (mammography, not CT), breast-imaging content cluster already saturated (4+ published pieces)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/health-it/enterprise-imaging/pacs/civie-radpod-pacs-offers-radiologists-greater-flexibility-teleradiology-workflows",
+      "date": "2026-12-16",
+      "decision": "skipped at scoring -- PACS/workflow product feature announcement, thin fit for evergreen/news editorial voice, no distinct xAID angle beyond vendor feature coverage."
     }
   ]
 }

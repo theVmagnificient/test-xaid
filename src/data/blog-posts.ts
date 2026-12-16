@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'healthcare-cybersecurity-ai-attacks-imaging-vendors',
+    title: "RadNet's AI-Driven Cyberattacks: A Healthcare Cybersecurity Wake-Up Call for Imaging AI Vendors",
+    excerpt: 'RadNet disclosed three 2026 cyber incidents at its DeepHealth cloud unit and told the SEC it is seeing more AI-driven attempted intrusions — a diligence question for every cloud-hosted AI-reporting vendor.',
+    date: 'December 16, 2026',
+    dateIso: '2026-12-16',
+    category: 'Market & Policy',
+    readingTime: 8,
+    keywords: ["healthcare cybersecurity", "AI-driven cyberattacks", "imaging vendor security", "cloud radiology AI security", "AI reporting vendor diligence"],
+  },
+  {
     slug: 'radiologist-turnaround-time-performance-metric',
     title: 'Is Turnaround Time a Fair Way to Score Radiologists? A New Study Says No',
     excerpt: 'A 52,940-exam study found resident and fellow CT turnaround times looked 20%+ longer after adjustment — but the effect vanished under sensitivity analysis.',

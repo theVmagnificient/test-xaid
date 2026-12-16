@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/healthcare-cybersecurity-ai-attacks-imaging-vendors/",
       "/blog/radiologist-turnaround-time-performance-metric/",
       "/blog/how-referring-physicians-read-radiology-reports/",
       "/blog/state-ai-regulation-imaging-compliance-checklist/",
