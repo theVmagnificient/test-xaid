@@ -858,6 +858,13 @@
       "source": "",
       "date": "2026-12-16",
       "approved": "2026-12-16 founder-approved via telegram bot"
+    },
+    {
+      "slug": "coronary-artery-calcium-score-risk-reclassification",
+      "topic": "Experts Are Disputing What a Coronary Artery Calcium Score Actually Changes",
+      "source": "",
+      "date": "2026-12-17",
+      "approved": "2026-12-17 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8235,6 +8242,46 @@
       "url": "https://radiologybusiness.com/topics/health-it/enterprise-imaging/pacs/civie-radpod-pacs-offers-radiologists-greater-flexibility-teleradiology-workflows",
       "date": "2026-12-16",
       "decision": "skipped at scoring -- PACS/workflow product feature announcement, thin fit for evergreen/news editorial voice, no distinct xAID angle beyond vendor feature coverage."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-17",
+      "decision": "no pick - backlogLow flagged (only 1 queued keyword remains: 'radiologist shortage', vol 320/KD11); not eligible (cannibalization/duplicate risk vs. existing shortage-themed content, same as 2026-12-16 assessment). No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/experts-challenge-recent-commentary-cac-risk-reclassification",
+      "date": "2026-12-17",
+      "decision": "drafted (fitScore 8, seoScore 7, interestScore 8) as coronary-artery-calcium-score-risk-reclassification -- gate ready, fact-check pass; selected as the single autorun pick, published today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/circle-ai-plaque-analysis-expands-role-ccta-cardiovascular-risk-assessment",
+      "date": "2026-12-17",
+      "decision": "drafted (fitScore 6, seoScore 8, interestScore 6) as ct-coronary-angiography-reimbursement-volume-growth, reframed away from the named vendor -- gate ready but fact-check fix-needed (3 citation-URL mismatches, corrected in-file). Disqualified from selection: source item is built around a single AI vendor's product (Circle AI); founder's HARD TOPIC RULE disqualifies competitor/competitor-adjacent vendor product-launch subjects even when reframed and even if fact-check is clean. Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-chatbot-may-help-technologist-onboarding-study-finds",
+      "date": "2026-12-17",
+      "decision": "drafted (fitScore 5, seoScore 6, interestScore 6) as radiology-technologist-training-ai-chatbot -- gate ready, fact-check pass; not selected today (tangential to core CT-reporting-AI thesis -- workforce onboarding, not interpretation -- and lower fit/SEO score than the CAC pick). Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "date": "2026-12-17",
+      "decision": "scored (fitScore 5, seoScore 6, interestScore 7) but not drafted -- landmark liquid-biopsy FDA approval, genuinely new topic, but tie to xAID's B2B CT-reporting positioning is indirect (strategic/positioning content, not reimbursement or workflow evidence); did not make the top-3 drafting cut this cycle."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiology-providers-must-pay-more-2m-over-alleged-eye-care-kickback-scheme",
+      "date": "2026-12-17",
+      "decision": "scored (fitScore 4, seoScore 2, interestScore 5) -- weakest shortlist survivor, no keyword volume found (demand-gen only) and the AI-documentation tie-in to the kickback settlement is a stretch; not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/telix-pharmaceuticals-again-seeks-approval-kidney-cancer-pet-imaging-agent",
+      "date": "2026-12-17",
+      "decision": "skipped at scoring -- PET imaging agent (radiopharmaceutical) regulatory resubmission, not CT/AI-reporting relevant, off-topic for xAID positioning."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/acr-warns-against-using-thermography-screen-breast-cancer",
+      "date": "2026-12-17",
+      "decision": "skipped at scoring -- thermography vs. mammography screening-modality bulletin, wrong core modality (not CT), breast-imaging content cluster already saturated."
     }
   ]
 }

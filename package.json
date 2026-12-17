@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/coronary-artery-calcium-score-risk-reclassification/",
       "/blog/healthcare-cybersecurity-ai-attacks-imaging-vendors/",
       "/blog/radiologist-turnaround-time-performance-metric/",
       "/blog/how-referring-physicians-read-radiology-reports/",

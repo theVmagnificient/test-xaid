@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'coronary-artery-calcium-score-risk-reclassification',
+    title: 'Experts Are Disputing What a Coronary Artery Calcium Score Actually Changes',
+    excerpt: 'A JAMA letter exchange disputes how much a coronary artery calcium score should reclassify cardiovascular risk, and what that means for CT reporting.',
+    date: 'December 17, 2026',
+    dateIso: '2026-12-17',
+    category: 'Clinical Evidence',
+    readingTime: 8,
+    keywords: ["coronary artery calcium score", "CAC risk reclassification", "PREVENT equations", "coronary calcium reporting", "structured CT reporting"],
+  },
+  {
     slug: 'healthcare-cybersecurity-ai-attacks-imaging-vendors',
     title: "RadNet's AI-Driven Cyberattacks: A Healthcare Cybersecurity Wake-Up Call for Imaging AI Vendors",
     excerpt: 'RadNet disclosed three 2026 cyber incidents at its DeepHealth cloud unit and told the SEC it is seeing more AI-driven attempted intrusions — a diligence question for every cloud-hosted AI-reporting vendor.',
