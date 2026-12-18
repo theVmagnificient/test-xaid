@@ -865,6 +865,13 @@
       "source": "",
       "date": "2026-12-17",
       "approved": "2026-12-17 founder-approved via telegram bot"
+    },
+    {
+      "slug": "hipaa-corrective-action-plan-radiology",
+      "topic": "What a HIPAA Corrective Action Plan Actually Requires: A $185,000 Radiology Case Study",
+      "source": "",
+      "date": "2026-12-18",
+      "approved": "2026-12-18 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8282,6 +8289,41 @@
       "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/acr-warns-against-using-thermography-screen-breast-cancer",
       "date": "2026-12-17",
       "decision": "skipped at scoring -- thermography vs. mammography screening-modality bulletin, wrong core modality (not CT), breast-imaging content cluster already saturated."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-18",
+      "decision": "no pick - evergreen-seo-pipeline reported backlogLow, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/115-physician-teleradiology-firm-opts-employee-ownership-instead-private-equity",
+      "date": "2026-12-18",
+      "decision": "drafted -> employee-stock-ownership-plan-radiology-practice (gate ready; factcheck fix-needed - Nevada PE-share rounding and an unsupported industry-wide 1099 generalization, both corrected in-draft). NOT chosen - hipaa-corrective-action-plan-radiology picked instead (clean factcheck pass). Draft left un-integrated in content-pipeline/drafts/ for a future run's consideration."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/hhs-orders-kentucky-radiology-practice-pay-fine-make-corrections-following-cyberattack",
+      "date": "2026-12-18",
+      "decision": "drafted -> hipaa-corrective-action-plan-radiology (gate ready; factcheck pass, 0 flagged claims). CHOSEN for 2026-12-18 publish - integrated into the site (4-file contract complete)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/neuroimaging/updated-stroke-guideline-highlights-mris-role-assessing-alzheimers-treatment-related-bleeds",
+      "date": "2026-12-18",
+      "decision": "drafted -> amyloid-related-imaging-abnormalities-monitoring (gate ready; factcheck fix-needed - the Radiology Business source URL 403s to automated fetches and couldn't be independently re-verified, though the underlying AHA/ASA guideline is corroborated elsewhere). NOT chosen - hipaa-corrective-action-plan-radiology picked instead (clean factcheck pass). Draft left un-integrated in content-pipeline/drafts/ for a future run's consideration."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/new-york-bill-would-eliminate-cost-sharing-image-guided-breast-biopsies",
+      "date": "2026-12-18",
+      "decision": "skipped - scored (fitScore 5, seoScore 5, interestScore 5) but ranked below the top-3 drafting cutoff; weaker core fit (state insurance-mandate story once-removed from CT/AI-reporting). Not drafted today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/interventional-radiology-chain-elmnt-ir-expands-new-market",
+      "date": "2026-12-18",
+      "decision": "skipped - scored (fitScore 3, seoScore 2, interestScore 3); single-location outpatient IR expansion, interventional (procedural) rather than diagnostic CT reporting, no research/reimbursement/AI hook. Not drafted today."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "date": "2026-12-18",
+      "decision": "re-surfaced from yesterday's ingest; scored dedupOk=false (already scored 2026-12-17, same conclusion - fit is indirect/positioning-only, didn't make the top-3 cut). Skipped again, not drafted."
     }
   ]
 }

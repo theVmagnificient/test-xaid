@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/hipaa-corrective-action-plan-radiology/",
       "/blog/coronary-artery-calcium-score-risk-reclassification/",
       "/blog/healthcare-cybersecurity-ai-attacks-imaging-vendors/",
       "/blog/radiologist-turnaround-time-performance-metric/",

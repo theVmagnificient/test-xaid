@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hipaa-corrective-action-plan-radiology',
+    title: 'What a HIPAA Corrective Action Plan Actually Requires: A $185,000 Radiology Case Study',
+    excerpt: "A Kentucky radiology practice agreed to pay $185,000 and submit to two years of OCR monitoring after a ransomware breach. Here's exactly what its corrective action plan requires.",
+    date: 'December 18, 2026',
+    dateIso: '2026-12-18',
+    category: 'Compliance',
+    readingTime: 8,
+    keywords: ["HIPAA corrective action plan radiology", "OCR corrective action plan", "HIPAA Security Rule risk analysis", "HIPAA ransomware settlement", "radiology HIPAA compliance"],
+  },
+  {
     slug: 'coronary-artery-calcium-score-risk-reclassification',
     title: 'Experts Are Disputing What a Coronary Artery Calcium Score Actually Changes',
     excerpt: 'A JAMA letter exchange disputes how much a coronary artery calcium score should reclassify cardiovascular risk, and what that means for CT reporting.',
