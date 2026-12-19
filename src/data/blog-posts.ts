@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'amyloid-related-imaging-abnormalities-reporting-volume',
+    title: 'ARIA Monitoring Is Quietly Becoming a Neuro-MRI Reporting Capacity Problem',
+    excerpt: "Every patient started on an anti-amyloid Alzheimer's drug now comes with a mandatory four-to-five-scan MRI schedule to monitor for amyloid-related imaging abnormalities (ARIA). The patient population is growing fast, a third of scans come back positive, and a new stroke guideline just added unscheduled reads on top.",
+    date: 'December 19, 2026',
+    dateIso: '2026-12-19',
+    category: 'Screening & Capacity',
+    readingTime: 8,
+    keywords: ["amyloid-related imaging abnormalities", "ARIA MRI reporting", "lecanemab MRI monitoring", "donanemab MRI schedule", "neuro-MRI reporting capacity"],
+  },
+  {
     slug: 'hipaa-corrective-action-plan-radiology',
     title: 'What a HIPAA Corrective Action Plan Actually Requires: A $185,000 Radiology Case Study',
     excerpt: "A Kentucky radiology practice agreed to pay $185,000 and submit to two years of OCR monitoring after a ransomware breach. Here's exactly what its corrective action plan requires.",

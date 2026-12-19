@@ -872,6 +872,13 @@
       "source": "",
       "date": "2026-12-18",
       "approved": "2026-12-18 founder-approved via telegram bot"
+    },
+    {
+      "slug": "amyloid-related-imaging-abnormalities-reporting-volume",
+      "topic": "ARIA Monitoring Is Quietly Becoming a Neuro-MRI Reporting Capacity Problem",
+      "source": "",
+      "date": "2026-12-19",
+      "approved": "2026-12-19 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8324,6 +8331,46 @@
       "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
       "date": "2026-12-18",
       "decision": "re-surfaced from yesterday's ingest; scored dedupOk=false (already scored 2026-12-17, same conclusion - fit is indirect/positioning-only, didn't make the top-3 cut). Skipped again, not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiology-providers-must-pay-more-2m-over-alleged-eye-care-kickback-scheme",
+      "date": "2026-12-19",
+      "decision": "drafted -> anti-kickback-statute-ai-vendor-contracts-radiology (gate reject; factcheck fail - fabricated/misattributed DOJ quote found by adversarial fact-check, fix applied in-draft but gate forced to reject per the fail-verdict rule). NOT chosen - factcheck did not clear to pass. Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/115-physician-teleradiology-firm-opts-employee-ownership-instead-private-equity",
+      "date": "2026-12-19",
+      "decision": "drafted -> esop-financing-radiology-practice-ai-margin (gate needs-human; factcheck fix-needed, fixes applied in-draft - a rounded-up NCEO asset figure and a quote-fidelity issue). NOT chosen for 2026-12-19 - amyloid-related-imaging-abnormalities-reporting-volume picked instead (higher SEO value - real 390/mo keyword vs no searchable volume here; also a near-duplicate unintegrated draft employee-stock-ownership-plan-radiology-practice already exists from 2026-12-18). Draft left un-integrated in content-pipeline/drafts/."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/neuroimaging/updated-stroke-guideline-highlights-mris-role-assessing-alzheimers-treatment-related-bleeds",
+      "date": "2026-12-19",
+      "decision": "drafted -> amyloid-related-imaging-abnormalities-reporting-volume (gate needs-human; factcheck fix-needed, all fixes applied in-draft - shortened title/meta, added missing citations, fixed FAQ/JSON-LD sync). CHOSEN for 2026-12-19 publish - integrated into the site (4-file contract complete). Note: an unintegrated sibling draft on the same source item (amyloid-related-imaging-abnormalities-monitoring, from 2026-12-18) remains un-integrated in content-pipeline/drafts/ and was not used."
+    },
+    {
+      "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "date": "2026-12-19",
+      "decision": "skipped - re-scored (fitScore 5, seoScore 5, interestScore 7); confirmatory-imaging-volume reframe considered but still judged indirect/positioning-only relative to the top-3 drafting cutoff. Not drafted today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-chatbot-may-help-technologist-onboarding-study-finds",
+      "date": "2026-12-19",
+      "decision": "skipped - scored (fitScore 5, seoScore 4, interestScore 5); workforce-shortage mitigation angle tangential to core CT-interpretation thesis, ranked below the top-3 drafting cutoff. Not drafted today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/personalized-risk-model-could-reduce-mammography-frequency-most-women-under-50",
+      "date": "2026-12-19",
+      "decision": "skipped - scored (fitScore 4, seoScore 3, interestScore 5); wrong core modality (mammography not CT) and breast-imaging cluster already saturated. Not drafted today."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/new-york-bill-would-eliminate-cost-sharing-image-guided-breast-biopsies",
+      "date": "2026-12-19",
+      "decision": "re-surfaced from a prior ingest; re-scored (fitScore 5, seoScore 4, interestScore 5), same conclusion as 2026-12-18 - weakest fit on the list, once-removed from CT/AI-reporting. Skipped again, not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix",
+      "date": "2026-12-19",
+      "decision": "skipped - scored (fitScore 4, seoScore 3, interestScore 4); dedupOk=false, reimbursement-policy content cluster heavily saturated (5+ published pieces already cover the 'pay flat, throughput is the lever' thesis). Not drafted today."
     }
   ]
 }

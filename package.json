@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/amyloid-related-imaging-abnormalities-reporting-volume/",
       "/blog/hipaa-corrective-action-plan-radiology/",
       "/blog/coronary-artery-calcium-score-risk-reclassification/",
       "/blog/healthcare-cybersecurity-ai-attacks-imaging-vendors/",
