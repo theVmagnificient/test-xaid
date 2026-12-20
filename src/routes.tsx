@@ -32,6 +32,7 @@ export const routeImporters: Record<string, () => Promise<PageModule>> = {
   '/integrations': () => import('./pages/Integrations'),
   '/how-ai-ct-reporting-works': () => import('./pages/HowAiCtReportingWorks'),
   '/blog': () => import('./pages/Blog'),
+  '/blog/advanced-practice-provider-lung-screening-orders': () => import('./pages/blog/AdvancedPracticeProviderLungScreeningOrders'),
   '/blog/amyloid-related-imaging-abnormalities-reporting-volume': () => import('./pages/blog/AmyloidRelatedImagingAbnormalitiesReportingVolume'),
   '/blog/hipaa-corrective-action-plan-radiology': () => import('./pages/blog/HipaaCorrectiveActionPlanRadiology'),
   '/blog/coronary-artery-calcium-score-risk-reclassification': () => import('./pages/blog/CoronaryArteryCalciumScoreRiskReclassification'),

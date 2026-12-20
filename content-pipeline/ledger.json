@@ -879,6 +879,13 @@
       "source": "",
       "date": "2026-12-19",
       "approved": "2026-12-19 founder-approved via telegram bot"
+    },
+    {
+      "slug": "advanced-practice-provider-lung-screening-orders",
+      "topic": "Non-Physicians Now Order 1 in 5 Lung Screening CTs — What It Means for Reporting",
+      "source": "",
+      "date": "2026-12-20",
+      "approved": "2026-12-20 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8371,6 +8378,96 @@
       "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix",
       "date": "2026-12-19",
       "decision": "skipped - scored (fitScore 4, seoScore 3, interestScore 4); dedupOk=false, reimbursement-policy content cluster heavily saturated (5+ published pieces already cover the 'pay flat, throughput is the lever' thesis). Not drafted today."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-20",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/advanced-practice-providers-increasingly-ordering-ct-lung-cancer-screening-exams",
+      "date": "2026-12-20",
+      "decision": "drafted -> advanced-practice-provider-lung-screening-orders (factcheck pass, gate ready, chosen for 2026-12-20 publish)"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/house-passes-healthcare-bill-radiologist-medicare-pay-fix",
+      "date": "2026-12-20",
+      "decision": "re-surfaced and re-scored (fitScore 8, seoScore 4, interestScore 7, dedupOk true this time - distinct specific-bill-passage hook vs. the broader fee-schedule/pay-stagnation pieces); drafted -> medicare-pay-fix-radiologist-throughput (factcheck pass, gate ready); not selected for publish - advanced-practice-provider-lung-screening-orders scored higher on SEO/interest and carries less narrative-recurrence risk (this would be the 3rd 'throughput is the only lever' thesis piece)"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "date": "2026-12-20",
+      "decision": "drafted -> multi-cancer-early-detection-blood-test-imaging-reporting (factcheck pass, gate ready); not selected for publish - lower fit to core CT-AI-reporting (fitScore 5) and medium cannibalization risk vs. 3 existing un-published sibling drafts on the same GRAIL/MCED story (multi-cancer-early-detection-blood-test-ct-volume, multi-cancer-blood-test-ct-screening-volume, mced-blood-test-imaging-workup-bottleneck)"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/acr-warns-against-using-thermography-screen-breast-cancer",
+      "date": "2026-12-20",
+      "decision": "skipped - scored (fitScore 5, seoScore 7, interestScore 6) but not in today's top 3; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/new-york-bill-would-eliminate-cost-sharing-image-guided-breast-biopsies",
+      "date": "2026-12-20",
+      "decision": "re-surfaced from 2026-12-18/19 ingests; re-scored (fitScore 6, seoScore 6, interestScore 6) but not in today's top 3; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/personalized-risk-model-could-reduce-mammography-frequency-most-women-under-50",
+      "date": "2026-12-20",
+      "decision": "skipped - scored (fitScore 6, seoScore 4, interestScore 7) but not in today's top 3; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-chatbot-may-help-technologist-onboarding-study-finds",
+      "date": "2026-12-20",
+      "decision": "skipped - scored (fitScore 6, seoScore 3, interestScore 6) but not in today's top 3; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/115-physician-teleradiology-firm-opts-employee-ownership-instead-private-equity",
+      "date": "2026-12-20",
+      "decision": "skipped - scored (fitScore 5, seoScore 3, interestScore 5); dedupOk=false, near-duplicate of radiology-private-equity-stay-independent and radiology-groups-share-infrastructure-stay-independent (alternatives-to-PE theme already covered twice). Not drafted."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/hhs-orders-kentucky-radiology-practice-pay-fine-make-corrections-following-cyberattack",
+      "date": "2026-12-20",
+      "decision": "skipped - duplicate of already-published hipaa-corrective-action-plan-radiology (2026-12-18), same HHS/Kentucky radiology cyberattack settlement; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/neuroimaging/updated-stroke-guideline-highlights-mris-role-assessing-alzheimers-treatment-related-bleeds",
+      "date": "2026-12-20",
+      "decision": "skipped - duplicate/overlap of already-published amyloid-related-imaging-abnormalities-reporting-volume (2026-12-19), same ARIA/stroke-guideline MRI monitoring story; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/radiology-providers-must-pay-more-2m-over-alleged-eye-care-kickback-scheme",
+      "date": "2026-12-20",
+      "decision": "skipped - legal kickback settlement, no CT-AI-reporting or imaging-workflow angle; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/telix-pharmaceuticals-again-seeks-approval-kidney-cancer-pet-imaging-agent",
+      "date": "2026-12-20",
+      "decision": "skipped - radiopharmaceutical/PET-agent regulatory story, no reporting-workflow angle; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/computed-tomography-ct/experts-challenge-recent-commentary-cac-risk-reclassification",
+      "date": "2026-12-20",
+      "decision": "skipped - duplicate of already-published coronary-artery-calcium-score-risk-reclassification (2026-12-17), same CAC risk-reclassification debate; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/circle-ai-plaque-analysis-expands-role-ccta-cardiovascular-risk-assessment",
+      "date": "2026-12-20",
+      "decision": "skipped - competitor-adjacent AI cardiac-imaging vendor product story (Circle Cardiovascular Imaging), no xAID reporting-workflow angle; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/health-it/radnet-experiencing-uptick-ai-driven-cybersecurity-intrusions",
+      "date": "2026-12-20",
+      "decision": "skipped - single-company cybersecurity incident, cybersecurity theme already well covered in ledger; no new reporting-workflow angle; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/interventional-radiology-chain-elmnt-ir-expands-new-market",
+      "date": "2026-12-20",
+      "decision": "skipped - routine vendor market-expansion announcement, no distinct reporting-capacity or xAID angle; not scored"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+      "date": "2026-12-20",
+      "decision": "skipped - executive personnel announcement, not article-worthy; no xAID angle; not scored"
     }
   ]
 }

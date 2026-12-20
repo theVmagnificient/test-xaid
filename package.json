@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/advanced-practice-provider-lung-screening-orders/",
       "/blog/amyloid-related-imaging-abnormalities-reporting-volume/",
       "/blog/hipaa-corrective-action-plan-radiology/",
       "/blog/coronary-artery-calcium-score-risk-reclassification/",

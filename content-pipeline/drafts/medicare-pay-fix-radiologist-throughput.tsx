@@ -6,8 +6,8 @@ import KeyStats from '@/components/KeyStats';
 const MedicarePayFixRadiologistThroughput = () => {
   const post = {
     title: "House Passed a 2.4% Medicare Pay Fix for Radiologists. The Real Problem Isn't the Rate.",
-    dateIso: '2026-12-16',
-    date: 'December 16, 2026',
+    dateIso: '2026-12-20',
+    date: 'December 20, 2026',
     category: 'Policy & Reimbursement',
     readingTime: 8,
     description: "The House passed a 2.4% Medicare pay bump for radiologists 358-6. Here's why that's a rounding error against the real constraint: imaging volume is outgrowing the radiologist workforce, and throughput per radiologist — not the per-study rate — is the lever left.",

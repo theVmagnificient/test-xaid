@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'advanced-practice-provider-lung-screening-orders',
+    title: 'Non-Physicians Now Order 1 in 5 Lung Screening CTs — What It Means for Reporting',
+    excerpt: "A new JACR study of 294,000+ Medicare lung screening exams finds advanced practice providers now order 22.3% of them, up from 10.8% a decade ago. More ordering entry points means more referral patterns a reading queue has to absorb without slowing down.",
+    date: 'December 20, 2026',
+    dateIso: '2026-12-20',
+    category: 'Clinical Evidence',
+    readingTime: 7,
+    keywords: ["advanced practice provider imaging orders", "lung cancer screening CT ordering", "APP imaging referrals", "low-dose CT lung cancer screening", "structured radiology reporting"],
+  },
+  {
     slug: 'amyloid-related-imaging-abnormalities-reporting-volume',
     title: 'ARIA Monitoring Is Quietly Becoming a Neuro-MRI Reporting Capacity Problem',
     excerpt: "Every patient started on an anti-amyloid Alzheimer's drug now comes with a mandatory four-to-five-scan MRI schedule to monitor for amyloid-related imaging abnormalities (ARIA). The patient population is growing fast, a third of scans come back positive, and a new stroke guideline just added unscheduled reads on top.",
