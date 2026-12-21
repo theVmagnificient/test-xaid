@@ -886,6 +886,13 @@
       "source": "",
       "date": "2026-12-20",
       "approved": "2026-12-20 founder-approved via telegram bot"
+    },
+    {
+      "slug": "breast-cancer-risk-model-ct-triage",
+      "topic": "A Personalized Breast Cancer Risk Model Cut Mammogram Frequency for 87% of Women Under 50 — The Same Logic Applies to CT Reporting Queues",
+      "source": "",
+      "date": "2026-12-21",
+      "approved": "2026-12-21 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8468,6 +8475,56 @@
       "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
       "date": "2026-12-20",
       "decision": "skipped - executive personnel announcement, not article-worthy; no xAID angle; not scored"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-confirms-radiologist-next-us-surgeon-general",
+      "date": "2026-12-21",
+      "decision": "skipped - scored (fitScore 3, seoScore 2, interestScore 4); political appointment story, nominee is a breast specialist not a diagnostic/CT radiologist, near-zero B2B imaging-AI search intent, weak core fit; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-passes-healthcare-bill-radiologist-medicare-pay-increase",
+      "date": "2026-12-21",
+      "decision": "drafted -> health-care-extenders-act-radiologist-pay-increase (gate needs-human; factcheck fix-needed, 1 material fix applied: corrected 2.31% conflated with CMS scheduled-cut figure to 2.365% legislative conversion-factor increase); not selected for publish today (breast-cancer-risk-model-ct-triage chosen instead, gate ready vs needs-human); left un-integrated in drafts/"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-governance-and-reimbursement-will-be-major-federal-healthcare-policy-issues-2027-and-beyond",
+      "date": "2026-12-21",
+      "decision": "drafted -> ai-reimbursement-healthcare-policy-2027 (gate needs-human; factcheck fix-needed but no mechanical fixes required, two claims flagged as true-but-loosely-sourced not fabricated); not selected for publish today (breast-cancer-risk-model-ct-triage chosen instead, gate ready vs needs-human); left un-integrated in drafts/"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/115-physician-teleradiology-firm-opts-employee-ownership-instead-private-equity",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; re-scored (fitScore 5, seoScore 3, interestScore 5); dedupOk=false, same ESOP/private-equity near-duplicate as prior drafts (employee-stock-ownership-plan-radiology-practice, esop-financing-radiology-practice-ai-margin); skipped again, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/personalized-risk-model-could-reduce-mammography-frequency-most-women-under-50",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; scored (fitScore 5, seoScore 4, interestScore 6) and this time drafted -> breast-cancer-risk-model-ct-triage (gate ready; factcheck fix-needed, 3 corrections applied in-draft: pub date Dec->Oct 2026, cohort count corrected to 3 cohorts summing to 9,761 not 2, decoupled conflated 35/41 vs 69%/54% statistic). CHOSEN and published 2026-12-21 (low cannibalization risk)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/new-york-bill-would-eliminate-cost-sharing-image-guided-breast-biopsies",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again (4th ingest in a row); not in today's top-3 drafting cutoff; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/hhs-orders-kentucky-radiology-practice-pay-fine-make-corrections-following-cyberattack",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; duplicate of already-published hipaa-corrective-action-plan-radiology (2026-12-18); not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/interventional-radiology-chain-elmnt-ir-expands-new-market",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; routine vendor market-expansion announcement, no distinct reporting-capacity or xAID angle; not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/neuroimaging/updated-stroke-guideline-highlights-mris-role-assessing-alzheimers-treatment-related-bleeds",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; duplicate/overlap of already-published amyloid-related-imaging-abnormalities-reporting-volume; not scored, not drafted"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+      "date": "2026-12-21",
+      "decision": "re-surfaced again; executive personnel announcement, not article-worthy, no xAID angle; not scored, not drafted"
     }
   ]
 }

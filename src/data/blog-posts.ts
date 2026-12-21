@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'breast-cancer-risk-model-ct-triage',
+    title: 'A Personalized Breast Cancer Risk Model Cut Mammogram Frequency for 87% of Women Under 50 — The Same Logic Applies to CT Reporting Queues',
+    excerpt: "A 9,761-woman Singapore-Malaysia study found a personalized risk score let 87% of women aged 40-49 safely space out mammograms. The risk-stratification logic behind it is the same one that should govern how a CT reporting queue is prioritized.",
+    date: 'December 21, 2026',
+    dateIso: '2026-12-21',
+    category: 'Operations',
+    readingTime: 7,
+    keywords: ["breast cancer risk model", "personalized breast cancer screening", "polygenic risk score mammography", "AI CT triage", "radiology worklist prioritization"],
+  },
+  {
     slug: 'advanced-practice-provider-lung-screening-orders',
     title: 'Non-Physicians Now Order 1 in 5 Lung Screening CTs — What It Means for Reporting',
     excerpt: "A new JACR study of 294,000+ Medicare lung screening exams finds advanced practice providers now order 22.3% of them, up from 10.8% a decade ago. More ordering entry points means more referral patterns a reading queue has to absorb without slowing down.",
