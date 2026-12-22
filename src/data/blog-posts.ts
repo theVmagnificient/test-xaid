@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'whole-body-mri-screening-incidental-findings',
+    title: 'A Whole-Body MRI Study Found 68% of Its Cancers Have No Screening Test — They Still Need a Workup',
+    excerpt: "A new study of 1,011 adults found that most cancers caught on elective whole-body MRI lack a standard screening test — and there's no standard follow-up protocol for them either.",
+    date: 'December 22, 2026',
+    dateIso: '2026-12-22',
+    category: 'Clinical Evidence',
+    readingTime: 7,
+    keywords: ["whole body MRI screening incidental findings", "elective whole-body MRI", "whole-body MRI cancer screening", "incidental findings workup", "CT reporting capacity"],
+  },
+  {
     slug: 'breast-cancer-risk-model-ct-triage',
     title: 'A Personalized Breast Cancer Risk Model Cut Mammogram Frequency for 87% of Women Under 50 — The Same Logic Applies to CT Reporting Queues',
     excerpt: "A 9,761-woman Singapore-Malaysia study found a personalized risk score let 87% of women aged 40-49 safely space out mammograms. The risk-stratification logic behind it is the same one that should govern how a CT reporting queue is prioritized.",

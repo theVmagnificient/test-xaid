@@ -893,6 +893,13 @@
       "source": "",
       "date": "2026-12-21",
       "approved": "2026-12-21 founder-approved via telegram bot"
+    },
+    {
+      "slug": "whole-body-mri-screening-incidental-findings",
+      "topic": "A Whole-Body MRI Study Found 68% of Its Cancers Have No Screening Test — They Still Need a Workup",
+      "source": "",
+      "date": "2026-12-22",
+      "approved": "2026-12-22 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8525,6 +8532,46 @@
       "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
       "date": "2026-12-21",
       "decision": "re-surfaced again; executive personnel announcement, not article-worthy, no xAID angle; not scored, not drafted"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/elucid-upsizes-series-d-funding-round-to-80m/886399/",
+      "date": "2026-12-21",
+      "decision": "ingested; AI-cardio-CT vendor funding round announcement (also re-surfaced from Radiology Business as a duplicate), no distinct xAID reporting-capacity angle; not scored, not drafted"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+      "date": "2026-12-18",
+      "decision": "ingested; executive personnel announcement, not article-worthy, no xAID angle; not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-quality/philips-shares-updated-instructions-addressing-potentially-fatal-safety-issue-ir-systems",
+      "date": "2026-12-22",
+      "decision": "scored (fitScore 3, seoScore 2, interestScore 3); third Philips device-safety story in the ledger, wrong modality (interventional, not diagnostic CT), thematically saturated; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/many-cancers-detected-elective-whole-body-mri-have-no-standard-screening-test-study-suggests",
+      "date": "2026-12-21",
+      "decision": "scored (fitScore 7, seoScore 6, interestScore 8); drafted -> whole-body-mri-screening-incidental-findings (gate ready; factcheck fix-needed, 1 correction applied in-draft: cancer screening-category breakdown corrected to 15 outside screening / 6 within / 1 unclassified, matching the study's own methodology). CHOSEN and published 2026-12-22 (low cannibalization risk; one unintegrated sibling draft on an adjacent whole-body-MRI angle, whole-body-mri-screening-radiology-capacity.tsx, left un-integrated for founder scheduling)."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/elucid-secures-additional-80-million-advance-ai-tools-cardiovascular-ct-analysis",
+      "date": "2026-12-21",
+      "decision": "ingested; duplicate of the MedTech Dive Elucid Series D story; not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-confirms-radiologist-next-us-surgeon-general",
+      "date": "2026-12-20",
+      "decision": "ingested; personnel appointment (surgeon general confirmation), not article-worthy, no xAID angle; not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-passes-healthcare-bill-radiologist-medicare-pay-increase",
+      "date": "2026-12-20",
+      "decision": "scored (fitScore 4, seoScore 2, interestScore 4); duplicate of already-drafted (unintegrated) health-care-extenders-act-radiologist-pay-increase; only worth running once signed into law; not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-governance-and-reimbursement-will-be-major-federal-healthcare-policy-issues-2027-and-beyond",
+      "date": "2026-12-18",
+      "decision": "scored (fitScore 6, seoScore 3, interestScore 6); near-zero search volume and reimbursement-policy cluster heavily saturated (5+ published pieces); only redeemable via a narrow bundled-AI-payment sub-angle not yet used; not drafted"
     }
   ]
 }

@@ -72,6 +72,7 @@
     "destination": "dist",
     "include": [
       "/",
+      "/blog/whole-body-mri-screening-incidental-findings/",
       "/blog/breast-cancer-risk-model-ct-triage/",
       "/blog/advanced-practice-provider-lung-screening-orders/",
       "/blog/amyloid-related-imaging-abnormalities-reporting-volume/",
