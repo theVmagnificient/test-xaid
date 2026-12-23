@@ -900,6 +900,13 @@
       "source": "",
       "date": "2026-12-22",
       "approved": "2026-12-22 founder-approved via telegram bot"
+    },
+    {
+      "slug": "shadow-ai-vibe-coding-radiology",
+      "topic": "Shadow AI in Healthcare: Vibe Coding vs. a Validated Clinical AI Product",
+      "source": "",
+      "date": "2026-12-23",
+      "approved": "2026-12-23 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8572,6 +8579,26 @@
       "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-governance-and-reimbursement-will-be-major-federal-healthcare-policy-issues-2027-and-beyond",
       "date": "2026-12-18",
       "decision": "scored (fitScore 6, seoScore 3, interestScore 6); near-zero search volume and reimbursement-policy cluster heavily saturated (5+ published pieces); only redeemable via a narrow bundled-AI-payment sub-angle not yet used; not drafted"
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-23",
+      "decision": "no pick - backlogLow flagged, no queued keyword available to draft. No draft produced; needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/mri-identifies-early-brain-signature-linked-profound-autism-risk",
+      "date": "2026-12-23",
+      "decision": "ingested; clinical neuroscience research (autism risk), no CT-AI-reporting/workflow angle; not scored, not drafted"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/envision-radiology-employee-stock-ownership-lawsuit-settles-12-million",
+      "date": "2026-12-23",
+      "decision": "scored (fitScore 7, seoScore 4, interestScore 6); drafted -> radiology-esop-vs-private-equity-due-diligence (gate needs-human, factcheck fix-needed -- lead stat discrepancy $177M company figure vs $163.7M figure corroborated by plaintiffs' counsel/legal press; draft left unintegrated in favor of the ready/pass pick for 2026-12-23)"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/vibe-coding-offers-radiologists-faster-way-prototype-ai-tools-without-programming-experience",
+      "date": "2026-12-23",
+      "decision": "scored (fitScore 6, seoScore 5, interestScore 7); drafted -> shadow-ai-vibe-coding-radiology (gate ready, factcheck pass); chosen and integrated for 2026-12-23 publish"
     }
   ]
 }

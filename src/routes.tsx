@@ -55,6 +55,7 @@ export const routeImporters: Record<string, () => Promise<PageModule>> = {
   '/blog/7t-mri-ms-lesion-reporting-time': () => import('./pages/blog/SevenTMriMsLesionReportingTime'),
   '/blog/remote-radiology-reading-throughput-bottleneck': () => import('./pages/blog/RemoteRadiologyReadingThroughputBottleneck'),
   '/blog/radiology-reporting-standards-contrast-parallel': () => import('./pages/blog/RadiologyReportingStandardsContrastParallel'),
+  '/blog/shadow-ai-vibe-coding-radiology': () => import('./pages/blog/ShadowAiVibeCodingRadiology'),
   '/blog/imaging-technologist-strike-capacity-risk': () => import('./pages/blog/ImagingTechnologistStrikeCapacityRisk'),
   '/blog/mri-protocoling-reporting-bottleneck': () => import('./pages/blog/MriProtocolingReportingBottleneck'),
   '/blog/fda-ai-medical-imaging-clearance-pace': () => import('./pages/blog/FdaAiMedicalImagingClearancePace'),

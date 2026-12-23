@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'shadow-ai-vibe-coding-radiology',
+    title: 'Shadow AI in Healthcare: Vibe Coding vs. a Validated Clinical AI Product',
+    excerpt: "Radiologists are now building AI prototypes in an afternoon with plain-language prompts — no code required. That's a different thing from a validated, change-controlled, FDA-aware clinical AI product. Here's the governance gap buyers need to understand.",
+    date: 'December 23, 2026',
+    dateIso: '2026-12-23',
+    category: 'AI Safety & Oversight',
+    readingTime: 8,
+    keywords: ["shadow AI in healthcare", "vibe coding radiology", "SaMD change control", "predetermined change control plan", "AI vendor due diligence radiology"],
+  },
+  {
     slug: 'whole-body-mri-screening-incidental-findings',
     title: 'A Whole-Body MRI Study Found 68% of Its Cancers Have No Screening Test — They Still Need a Workup',
     excerpt: "A new study of 1,011 adults found that most cancers caught on elective whole-body MRI lack a standard screening test — and there's no standard follow-up protocol for them either.",
