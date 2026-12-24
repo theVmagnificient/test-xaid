@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'radiologist-medicare-pay-increase-2027',
+    title: 'Radiologist Medicare Pay Increase 2027: The Rate Moved, Capacity Didn’t',
+    excerpt: "Congress passed the Health Care Extenders and Improvement Act, reversing a scheduled 2027 Medicare conversion-factor cut for radiologists and other physicians. The rate problem eased for a year. The capacity problem — imaging volume outgrowing the radiologist workforce — is untouched.",
+    date: 'December 24, 2026',
+    dateIso: '2026-12-24',
+    category: 'Policy & Reimbursement',
+    readingTime: 7,
+    keywords: ["radiologist medicare pay increase 2027", "Health Care Extenders and Improvement Act", "Medicare conversion factor 2027", "radiology reimbursement", "radiologist reporting throughput"],
+  },
+  {
     slug: 'shadow-ai-vibe-coding-radiology',
     title: 'Shadow AI in Healthcare: Vibe Coding vs. a Validated Clinical AI Product',
     excerpt: "Radiologists are now building AI prototypes in an afternoon with plain-language prompts — no code required. That's a different thing from a validated, change-controlled, FDA-aware clinical AI product. Here's the governance gap buyers need to understand.",

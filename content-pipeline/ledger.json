@@ -907,6 +907,13 @@
       "source": "",
       "date": "2026-12-23",
       "approved": "2026-12-23 founder-approved via telegram bot"
+    },
+    {
+      "slug": "radiologist-medicare-pay-increase-2027",
+      "topic": "Radiologist Medicare Pay Increase 2027: The Rate Moved, Capacity Didn’t",
+      "source": "",
+      "date": "2026-12-24",
+      "approved": "2026-12-24 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8599,6 +8606,36 @@
       "url": "https://radiologybusiness.com/topics/artificial-intelligence/vibe-coding-offers-radiologists-faster-way-prototype-ai-tools-without-programming-experience",
       "date": "2026-12-23",
       "decision": "scored (fitScore 6, seoScore 5, interestScore 7); drafted -> shadow-ai-vibe-coding-radiology (gate ready, factcheck pass); chosen and integrated for 2026-12-23 publish"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-passes-healthcare-bill-radiologist-medicare-pay-increase",
+      "date": "2026-12-24",
+      "decision": "scored (fitScore 8, seoScore 5, interestScore 7); drafted -> radiologist-medicare-pay-increase-2027 (gate ready, factcheck fix-needed -> 1 citation re-sourced to Kimbell & Associates' H.R. 11321 summary, now clean); chosen and integrated for 2026-12-24 publish"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/envision-radiology-employee-stock-ownership-lawsuit-settles-12-million",
+      "date": "2026-12-24",
+      "decision": "re-scored (fitScore 7, seoScore 4, interestScore 6); drafted -> radiology-esop-lawsuit-governance-risk (gate reject, factcheck FAIL -- fabricated '$163.7M agreed vs $177M paid' gap not in source, plus undisclosed abandonment of the two-tier pricing theory baked into KeyStats/body/FAQ/JSON-LD); disqualified, not integrated; left in drafts/ alongside two other unintegrated ESOP-themed drafts for founder review"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/senate-confirms-radiologist-next-us-surgeon-general",
+      "date": "2026-12-24",
+      "decision": "re-scored (fitScore 6, seoScore 6, interestScore 8) now that confirmation is a completed event; drafted -> radiologist-surgeon-general-nicole-saphier (gate needs-human, factcheck fix-needed -> 4 fixes applied, now factually clean); not integrated -- third attempt at this story, same strategic core-product-fit objection as prior 2026-09-17/2026-10-01 rejections (political personnel story, breast-imaging subspecialist, weak B2B imaging-AI intent) flagged for founder decision, not resolved by factual cleanliness alone"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-quality/philips-shares-updated-instructions-addressing-potentially-fatal-safety-issue-ir-systems",
+      "date": "2026-12-24",
+      "decision": "scored (fitScore 6, seoScore 4, interestScore 6); distinct device line (IR systems) from prior Philips/device-safety ledger entries but third article in this vein and keyword volume thin (10/mo); not drafted -- lower priority than the three shortlisted items actually drafted today"
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/mri-identifies-early-brain-signature-linked-profound-autism-risk",
+      "date": "2026-12-24",
+      "decision": "re-scored (fitScore 4, seoScore 5, interestScore 6); weakest fit of the day's shortlist -- pediatric neuroimaging research with no reporting-workflow, reimbursement, or shortage hook unless manufactured; not drafted"
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-24",
+      "decision": "no pick - backlogLow flagged again, no queued keyword available to draft. No draft produced; still needs founder replenishment via DataForSEO keyword_suggestions."
     }
   ]
 }

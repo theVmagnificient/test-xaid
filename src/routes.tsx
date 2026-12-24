@@ -177,6 +177,7 @@ export const routeImporters: Record<string, () => Promise<PageModule>> = {
   '/blog/ai-radiology-quality-assurance': () => import('./pages/blog/AiRadiologyQualityAssurance'),
   '/blog/radiology-report-language-precision': () => import('./pages/blog/RadiologyReportLanguagePrecision'),
   '/blog/clinical-indication-radiology-orders': () => import('./pages/blog/ClinicalIndicationRadiologyOrders'),
+  '/blog/radiologist-medicare-pay-increase-2027': () => import('./pages/blog/RadiologistMedicarePayIncrease2027'),
 };
 
 export const normalizePath = (pathname: string): string =>
