@@ -914,6 +914,13 @@
       "source": "",
       "date": "2026-12-24",
       "approved": "2026-12-24 founder-approved via telegram bot"
+    },
+    {
+      "slug": "radiology-esop-sale-due-diligence",
+      "topic": "The Envision Radiology ESOP Lawsuit: A Due-Diligence Lesson for Practice Sales",
+      "source": "",
+      "date": "2026-12-25",
+      "approved": "2026-12-25 founder-approved via telegram bot"
     }
   ],
   "seen": [
@@ -8636,6 +8643,21 @@
       "topic": "evergreen keyword backlog (autonomous run)",
       "date": "2026-12-24",
       "decision": "no pick - backlogLow flagged again, no queued keyword available to draft. No draft produced; still needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "topic": "evergreen keyword backlog (autonomous run)",
+      "date": "2026-12-25",
+      "decision": "no pick - backlogLow again, no queued keyword available to draft. No draft produced; still needs founder replenishment via DataForSEO keyword_suggestions."
+    },
+    {
+      "url": "https://radiologybusiness.com/topics/healthcare-management/legal-news/envision-radiology-employee-stock-ownership-lawsuit-settles-12-million",
+      "date": "2026-12-25",
+      "decision": "re-scored (fitScore 7, seoScore 4, interestScore 6); drafted -> radiology-esop-sale-due-diligence (gate ready, factcheck fix-needed -> fixed internal 'nine-figure'/'eight-figure' settlement-magnitude contradiction in FAQ text + JSON-LD, added missing canonical link, normalized trailing-slash URLs; now clean); fourth attempt at this story but first to avoid both the disputed $163.7M/$177M purchase-price trap and any fabricated figures -- chosen and integrated for 2026-12-25 publish"
+    },
+    {
+      "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
+      "date": "2026-12-25",
+      "decision": "scored (fitScore 6, seoScore 5, interestScore 6); drafted -> future-of-radiology-with-ai (gate ready, factcheck fix-needed -> date error fixed, title/meta length fixed, now factually clean); NOT integrated -- QA's own residual-uncertainty note flagged an unnamed-but-identifiable reference to a competitor-adjacent vendor's (Harrison.ai) product/regulatory milestone (generative report-drafting, breakthrough designation, RSNA-timed), which risks crossing the no-competitor-airtime rule's spirit per founder 2026-08-11 guidance even without naming/linking the vendor; autonomous run has no founder available to make that call, so disqualified per the rule's instruction that publishing nothing beats a competitor-airtime risk. Left in drafts/ for founder review -- may be publishable as-is or with that reference generalized/removed."
     }
   ]
 }

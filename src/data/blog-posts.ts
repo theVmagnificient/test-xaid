@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'radiology-esop-sale-due-diligence',
+    title: 'The Envision Radiology ESOP Lawsuit: A Due-Diligence Lesson for Practice Sales',
+    excerpt: "Envision Radiology's $12M ESOP lawsuit settlement is a governance warning, not just a legal footnote. What an ESOP-structured sale or recapitalization exposes imaging-center leadership to — and why auditable reporting data belongs in the due-diligence file.",
+    date: 'December 25, 2026',
+    dateIso: '2026-12-25',
+    category: 'M&A & Deal Structure',
+    readingTime: 7,
+    keywords: ["radiology practice esop lawsuit", "ESOP fiduciary duty radiology", "radiology practice sale due diligence", "radiology practice valuation dispute", "ERISA radiology practice"],
+  },
+  {
     slug: 'radiologist-medicare-pay-increase-2027',
     title: 'Radiologist Medicare Pay Increase 2027: The Rate Moved, Capacity Didn’t',
     excerpt: "Congress passed the Health Care Extenders and Improvement Act, reversing a scheduled 2027 Medicare conversion-factor cut for radiologists and other physicians. The rate problem eased for a year. The capacity problem — imaging volume outgrowing the radiologist workforce — is untouched.",
